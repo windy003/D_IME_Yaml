@@ -18,8 +18,8 @@ sort: by_weight
 
 
 
-
-反比	fan bi	1
+还支持	hai zhi ci	2
+反比	fan bi	69769
 要画的	yao hua de	1756
 要画	yao hua	2
 上面吗	shang mian ma	2
@@ -454,7 +454,7 @@ sort: by_weight
 犯的罪	fan de zui	1
 模式下	mo shi xia	1
 现在请你这样子	xian zai qin ni zhe yang zhi	9
-现在请你	xian zai qin ni	160
+现在请你	xian zai qin ni	161
 发生了	fa sheng le	302
 项目中	xiang mu zong	1083
 洪汗义	hong han yi	760
@@ -1363,8 +1363,8 @@ sort: by_weight
 候选框	hou xuan kuang	535
 常用语	chang yong yu	328
 一定	yi din	614294
-这样子	zhe yang zhi	975850
-是什么	shi sheng mo	1182408
+这样子	zhe yang zhi	975851
+是什么	shi sheng mo	1182409
 简拼	jian pin	4643
 安卓	an zhuo	84079
 就这样子	jiu zhe yang zhi	100
@@ -3414,7 +3414,7 @@ sort: by_weight
 芬	fen	1301
 粉	fen	4338
 份	fen	6408
-分	fen	69798
+分	fen	69803
 飌	feng	0
 艂	feng	0
 焨	feng	0
@@ -3994,7 +3994,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830515
+的	de	4830522
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -4910,7 +4910,7 @@ sort: by_weight
 添	tian	2385
 填	tian	344018
 田	tian	4781
-天	tian	344017
+天	tian	344119
 齠	tiao	0
 祒	tiao	0
 窱	tiao	0
@@ -5350,7 +5350,7 @@ sort: by_weight
 讷	ne	144
 呐	ne	188
 哪	ne	284
-呢	ne	1500758
+呢	ne	1500817
 恁	nen	267
 嫩	nen	2645
 螚	neng	15
@@ -5937,7 +5937,7 @@ sort: by_weight
 叻	le	827
 勒	le	3034
 乐	le	1500402
-了	le	1500812
+了	le	1500818
 踜	leng	0
 薐	leng	1
 睖	leng	1
@@ -8170,7 +8170,7 @@ sort: by_weight
 嗨	hai	1333
 害	hai	2854
 海	hai	12451
-还	hai	665399
+还	hai	665516
 莟	han	0
 雗	han	0
 蜭	han	0
@@ -8367,7 +8367,7 @@ sort: by_weight
 合	he	665396
 何	he	6636
 喝	he	15293
-和	he	665513
+和	he	665515
 拫	hen	2
 鞎	hen	3
 痕	hen	777
@@ -11335,7 +11335,7 @@ sort: by_weight
 瞎	xia	2132
 吓	xia	3197
 夏	xia	4503
-下	xia	246904
+下	xia	246921
 鼸	xian	0
 鷳	xian	0
 烍	xian	0
@@ -14765,7 +14765,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	2159
 再	zai	976197
-在	zai	976216
+在	zai	976218
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -17926,8 +17926,8 @@ sort: by_weight
 味	wei	3099
 喂	wei	3754
 位	wei	1193216
-未	wei	1193427
-为	wei	1193419
+未	wei	1193441
+为	wei	1193443
 薶	wo	0
 捰	wo	0
 婐	wo	0
@@ -22086,7 +22086,7 @@ sort: by_weight
 某天	mou tian	402
 谋略	mou lue	194
 牟利	mou li	186
-某个	mou ge	326113
+某个	mou ge	326114
 谋划	mou hua	413
 某家	mou jia	137
 谋求	mou qiu	532
@@ -25173,7 +25173,7 @@ sort: by_weight
 嘟囔	du nang	159
 读来	du lai	120
 肚里	du li	161
-独立	du li	4829617
+独立	du li	4830479
 度量	du liang	321
 都灵	du ling	155
 毒瘤	du liu	116
@@ -32483,7 +32483,7 @@ sort: by_weight
 还早	hai zao	629
 海贼	hai zei	154
 海子	hai zi	323
-孩子	hai zi	665178
+孩子	hai zi	665513
 还算	hai suan	2464
 害死	hai si	574
 还远	hai yuan	188
@@ -37132,7 +37132,7 @@ sort: by_weight
 蜻蜓	qing ting	315
 倾听	qing ting	815
 青铜	qing tong	401
-请你	qing ni	331102
+请你	qing ni	331103
 青年	qing nian	5276
 青鸟	qing niao	225
 请您	qing nin	4652
@@ -37503,7 +37503,7 @@ sort: by_weight
 取样	qu yang	247
 曲艺	qu yi	174
 趋于	qu yu	847
-区域	qu yu	330993
+区域	qu yu	331020
 去玩	qu wan	661
 去往	qu wang	128
 趣闻	qu wen	118
@@ -38280,7 +38280,7 @@ sort: by_weight
 陷入	xian ru	2883
 闲杂	xian za	246280
 先在	xian zai	442
-现在	xian zai	246895
+现在	xian zai	246902
 仙子	xian zi	712
 先走	xian zou	246608
 先祖	xian zu	136
@@ -38607,7 +38607,7 @@ sort: by_weight
 消逝	xiao shi	347
 小事	xiao shi	1478
 消失	xiao shi	246506
-小时	xiao shi	246694
+小时	xiao shi	246920
 消瘦	xiao shou	275
 小手	xiao shou	562
 销售	xiao shou	18926
@@ -39233,7 +39233,7 @@ sort: by_weight
 心如	xin ru	184
 新锐	xin rui	291
 心脏	xin zang	2018
-新增	xin zeng	246899
+新增	xin zeng	246901
 薪资	xin zi	501
 新作	xin zuo	531
 心醉	xin zui	113
@@ -40213,7 +40213,7 @@ sort: by_weight
 这两	zhe liang	1408
 遮盖	zhe gai	975375
 这歌	zhe ge	288
-这个	zhe ge	976216
+这个	zhe ge	976217
 这跟	zhe gen	232
 这根	zhe gen	246
 这更	zhe geng	107
@@ -40968,7 +40968,7 @@ sort: by_weight
 咫尺	zhi chi	128
 智齿	zhi chi	139
 只吃	zhi chi	311
-支持	zhi chi	976157
+支持	zhi chi	976190
 直冲	zhi chong	208
 之初	zhi chu	7517
 支出	zhi chu	2596
@@ -43213,7 +43213,7 @@ sort: by_weight
 晒得	shai de	111
 晒干	shai gan	168
 晒黑	shai hei	134
-筛选	shai xuan	1182038
+筛选	shai xuan	1182459
 筛查	shai cha	153
 晒晒	shai shai	190
 山本	shan ben	115
@@ -48115,7 +48115,7 @@ sort: by_weight
 圆了	yuan le	147
 院里	yuan li	381
 远离	yuan li	2038
-原理	yuan li	614664
+原理	yuan li	614733
 原料	yuan liao	2705
 原谅	yuan liang	2394
 园林	yuan lin	977
@@ -48978,7 +48978,7 @@ sort: by_weight
 爷们	ye men	388
 页眉	ye mei	158
 也没	ye mei	614131
-页面	ye mian	614620
+页面	ye mian	614704
 夜幕	ye mu	307
 夜风	ye feng	137
 也非	ye fei	114
@@ -49340,7 +49340,7 @@ sort: by_weight
 一缸	yi gang	110
 一刚	yi gang	184
 一格	yi ge	373897
-一个	yi ge	614746
+一个	yi ge	614747
 一根	yi gen	613989
 异构	yi gou	143
 以供	yi gong	272
@@ -49712,7 +49712,7 @@ sort: by_weight
 一眼	yi yan	614301
 益阳	yi yang	168
 异样	yi yang	472
-一样	yi yang	614672
+一样	yi yang	614679
 医药	yi yao	1708
 一叶	yi ye	241
 一页	yi ye	837
@@ -50730,7 +50730,7 @@ sort: by_weight
 予以	yu yi	3277
 语音	yu yin	614677
 遇有	yu you	105
-御用	yu yong	614676
+御用	yu yong	614678
 郁郁	yu yu	196
 鱼丸	yu wan	114
 余万	yu wan	169
@@ -51142,7 +51142,7 @@ sort: by_weight
 汪汪	wang wang	201
 旺旺	wang wang	1028
 往往	wang wang	10200
-王文	wang wen	10608
+王文	wang wen	1193427
 王位	wang wei	166
 王维	wang wei	191
 王伟	wang wei	316
@@ -52139,7 +52139,7 @@ sort: by_weight
 安南	an nan	263
 安妮	an ni	385
 安宁	an ning	647
-按钮	an niu	83846
+按钮	an niu	83847
 安乐	an le	205
 按理	an li	142
 安利	an li	849
@@ -53335,7 +53335,7 @@ sort: by_weight
 放射性	fang she xing	312
 放暑假	fang shu jia	130
 房子里	fang zi li	407
-访问量	fang wen liang	609
+访问量	fang wen liang	610
 访问者	fang wen zhe	225
 分辨率	fen bian lv	69640
 分布图	fen bu tu	117
