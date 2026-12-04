@@ -18,7 +18,9 @@ sort: by_weight
 
 
 
-字体大小	zhi ti da xiao	1
+
+标题信息	biao ti xin xi	1
+字体大小	zhi ti da xiao	2
 弹出框	tan chu kuang	3
 重新操作	cong xin cao zuo	1
 调整了	tiao zheng le	1
@@ -1450,7 +1452,7 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591268
+把	ba	591270
 吧	ba	591243
 竡	bai	0
 拝	bai	2
@@ -4035,7 +4037,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830563
+的	de	4830564
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -15200,7 +15202,7 @@ sort: by_weight
 醉	zui	2491
 罪	zui	975775
 嘴	zui	4583
-最	zui	975934
+最	zui	976246
 簒	cuan	0
 躥	cuan	0
 攛	cuan	0
@@ -19636,7 +19638,7 @@ sort: by_weight
 标点	biao dian	252
 标定	biao ding	143
 表态	biao tai	1019
-标题	biao ti	591247
+标题	biao ti	591248
 表头	biao tou	591214
 表里	biao li	147
 表露	biao lu	295
@@ -19978,7 +19980,7 @@ sort: by_weight
 不妨	bu fang	2367
 部份	bu fen	992
 不分	bu fen	1123
-部分	bu fen	591231
+部分	bu fen	591258
 布冯	bu feng	154
 不菲	bu fei	448
 不复	bu fu	188
@@ -24878,7 +24880,7 @@ sort: by_weight
 碟子	die zi	362
 蝶衣	die yi	114
 蝶舞	die wu	132
-顶部	ding bu	4830372
+顶部	ding bu	4830454
 订票	ding piao	686
 订房	ding fang	168
 顶风	ding feng	107
@@ -26296,7 +26298,7 @@ sort: by_weight
 条件	tiao jian	18605
 调教	tiao jiao	494
 调解	tiao jie	987
-调节	tiao jie	3782
+调节	tiao jie	18627
 跳进	tiao jin	210
 跳起	tiao qi	172
 挑起	tiao qi	489
@@ -43690,7 +43692,7 @@ sort: by_weight
 设想	she xiang	1181249
 社长	she zhang	557
 摄制	she zhi	130
-设置	she zhi	1182277
+设置	she zhi	1182278
 设成	she cheng	174
 射程	she cheng	273
 奢侈	she chi	1193
@@ -46251,7 +46253,7 @@ sort: by_weight
 姿态	zi tai	1619
 自提	zi ti	116
 自体	zi ti	138
-字体	zi ti	976185
+字体	zi ti	976186
 字条	zi tiao	131
 字头	zi tou	210
 自虐	zi nue	254
@@ -49257,7 +49259,7 @@ sort: by_weight
 一党	yi dang	125
 一档	yi dang	314
 已到	yi dao	247
-移到	yi dao	614286
+移到	yi dao	614745
 一刀	yi dao	811
 一到	yi dao	1003
 一道	yi dao	614247
