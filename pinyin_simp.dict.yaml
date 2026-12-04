@@ -18,6 +18,9 @@ sort: by_weight
 
 
 
+
+
+举例子	ju li zhi	1
 提示词	ti shi ci	1
 网页版本	wang ye ban ben	2
 弄一个	nong yi ge	1
@@ -194,7 +197,7 @@ sort: by_weight
 都显示	dou xian shi	6168
 只出现	zhi chu xian	1
 成功后	cheng gong hou	23
-这个功能	zhe ge gong neng	1
+这个功能	zhe ge gong neng	2
 放大缩小	fang da suo xiao	2
 雨晴	yu qin	1
 英文叫什么	yin wen jiao sheng mo	614690
@@ -1415,7 +1418,7 @@ sort: by_weight
 常用语	chang yong yu	328
 一定	yi din	614294
 这样子	zhe yang zhi	975852
-是什么	shi sheng mo	1182499
+是什么	shi sheng mo	1182500
 简拼	jian pin	4643
 安卓	an zhuo	84095
 就这样子	jiu zhe yang zhi	100
@@ -4045,7 +4048,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830568
+的	de	4830570
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -10929,7 +10932,7 @@ sort: by_weight
 曲	qu	331066
 取	qu	331100
 区	qu	331091
-去	qu	331113
+去	qu	331119
 愃	xuan	0
 蔙	xuan	0
 萲	xuan	0
@@ -11655,7 +11658,7 @@ sort: by_weight
 肖	xiao	2577
 晓	xiao	246517
 笑	xiao	14513
-小	xiao	246929
+小	xiao	246934
 鯗	xiang	0
 缿	xiang	0
 鱶	xiang	0
@@ -37183,7 +37186,7 @@ sort: by_weight
 蜻蜓	qing ting	315
 倾听	qing ting	815
 青铜	qing tong	401
-请你	qing ni	331109
+请你	qing ni	331112
 青年	qing nian	5276
 青鸟	qing niao	225
 请您	qing nin	4652
@@ -37507,7 +37510,7 @@ sort: by_weight
 区县	qu xian	545
 曲线	qu xian	1996
 取笑	qu xiao	292
-取消	qu xiao	331111
+取消	qu xiao	331114
 去向	qu xiang	523
 取向	qu xiang	546
 去想	qu xiang	564
@@ -44876,7 +44879,7 @@ sort: by_weight
 兽药	shou yao	178
 受邀	shou yao	193
 首要	shou yao	958
-首页	shou ye	1182130
+首页	shou ye	1182478
 授意	shou yi	112
 兽医	shou yi	361
 手艺	shou yi	506
