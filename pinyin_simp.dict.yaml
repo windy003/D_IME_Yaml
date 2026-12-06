@@ -19,8 +19,8 @@ sort: by_weight
 
 
 
-
-充电中	cong dian zong	1
+充电状态	cong dian zuang tai	1
+充电中	cong dian zong	253
 这个项目中的	zhe ge xiang mu zong de	2
 伊斯兰堡	yi si lan bao	1
 我没有	wo mei you	1
@@ -1438,7 +1438,7 @@ sort: by_weight
 候选框	hou xuan kuang	535
 常用语	chang yong yu	328
 一定	yi din	614294
-这样子	zhe yang zhi	975852
+这样子	zhe yang zhi	975853
 是什么	shi sheng mo	1182501
 简拼	jian pin	4643
 安卓	an zhuo	84095
@@ -1484,8 +1484,8 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591271
-吧	ba	591243
+把	ba	591274
+吧	ba	591275
 竡	bai	0
 拝	bai	2
 擘	bai	3
@@ -2707,7 +2707,7 @@ sort: by_weight
 妈	ma	9875
 马	ma	325618
 嘛	ma	70738
-吗	ma	326180
+吗	ma	326181
 鷶	mai	0
 嘪	mai	1
 霢	mai	1
@@ -4069,7 +4069,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830595
+的	de	4830596
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -9957,7 +9957,7 @@ sort: by_weight
 旧	jiu	558613
 久	jiu	558861
 酒	jiu	558433
-就	jiu	558873
+就	jiu	558877
 鵴	ju	0
 鋦	ju	0
 郹	ju	0
@@ -14378,7 +14378,7 @@ sort: by_weight
 使	shi	34422
 事	shi	1182279
 时	shi	1182490
-是	shi	1182507
+是	shi	1182508
 獣	shou	4
 綬	shou	5
 獸	shou	13
@@ -14840,7 +14840,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976257
 再	zai	976259
-在	zai	976270
+在	zai	976271
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -18002,7 +18002,7 @@ sort: by_weight
 喂	wei	3754
 位	wei	1193216
 未	wei	1193441
-为	wei	1193460
+为	wei	1193461
 薶	wo	0
 捰	wo	0
 婐	wo	0
@@ -33180,7 +33180,7 @@ sort: by_weight
 黑手	hei shou	455
 黑人	hei ren	1260
 黑子	hei zi	187
-黑色	hei se	665491
+黑色	hei se	665502
 黑烟	hei yan	117
 黑夜	hei ye	910
 黑衣	hei yi	288
@@ -38343,7 +38343,7 @@ sort: by_weight
 县市	xian shi	380
 先是	xian shi	1348
 现实	xian shi	12054
-显示	xian shi	246930
+显示	xian shi	246931
 娴熟	xian shu	269
 先说	xian shuo	622
 显然	xian ran	5436
@@ -39786,7 +39786,7 @@ sort: by_weight
 装得	zhuang de	974875
 装点	zhuang dian	179
 装订	zhuang ding	251
-状态	zhuang tai	976187
+状态	zhuang tai	976188
 撞了	zhuang le	269
 壮丽	zhuang li	252
 壮烈	zhuang lie	170
@@ -45748,7 +45748,7 @@ sort: by_weight
 入宫	ru gong	118
 如故	ru gu	139
 入股	ru gu	890
-如果	ru guo	1500833
+如果	ru guo	1500834
 入口	ru kou	15546
 入库	ru ku	974
 如画	ru hua	128
@@ -46285,7 +46285,7 @@ sort: by_weight
 姿态	zi tai	1619
 自提	zi ti	116
 自体	zi ti	138
-字体	zi ti	976186
+字体	zi ti	976189
 字条	zi tiao	131
 字头	zi tou	210
 自虐	zi nue	254
