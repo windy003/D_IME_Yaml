@@ -19,7 +19,10 @@ sort: by_weight
 
 
 
-很好用	hen hao yong	1
+
+
+当前时间	dang qian shi jian	1
+很好用	hen hao yong	761
 处理掉	chu li diao	1
 上滑	shang hua	1
 生活录音	sheng huo lu yin	4
@@ -852,7 +855,7 @@ sort: by_weight
 智能门锁	zi neng men suo	1
 设置页面	se zhi ye mian	1
 设置页	se zhi ye	1
-小部件	xiao bu jian	20
+小部件	xiao bu jian	21
 就可以	jiu ke yi	558869
 从新到旧	cong xing dao jiu	1
 从旧到新	cong jiu dao xin	212
@@ -1392,7 +1395,7 @@ sort: by_weight
 升序	sheng xu	1181092
 怎么实现的	zheng mo shi xian de	103
 父神	fu sheng	69796
-刷新	sua xin	1182462
+刷新	sua xin	1182465
 什么配置	sheng mo pei zhi	200
 可以是	ke yi shi	177
 上面的	shang mian de	1182434
@@ -6021,7 +6024,7 @@ sort: by_weight
 叻	le	827
 勒	le	3034
 乐	le	1500402
-了	le	1500842
+了	le	1500848
 踜	leng	0
 薐	leng	1
 睖	leng	1
@@ -8480,7 +8483,7 @@ sort: by_weight
 黒	hei	57
 嗨	hei	85
 嘿	hei	2355
-黑	hei	14316
+黑	hei	665533
 餱	hou	0
 鱟	hou	0
 鄇	hou	0
@@ -8510,7 +8513,7 @@ sort: by_weight
 侯	hou	665045
 後	hou	2787
 厚	hou	3079
-后	hou	665524
+后	hou	665532
 宖	hong	0
 篊	hong	0
 焢	hong	0
@@ -15674,7 +15677,7 @@ sort: by_weight
 塞	se	320
 涩	se	553
 瑟	se	574
-色	se	1182485
+色	se	1182521
 森	sen	2095
 鬙	seng	0
 僧	seng	792
@@ -17338,7 +17341,7 @@ sort: by_weight
 油	you	5961
 由	you	614685
 又	you	614583
-有	you	614786
+有	you	614787
 鯒	yong	0
 郺	yong	0
 鰫	yong	0
@@ -18189,7 +18192,7 @@ sort: by_weight
 呵	a	337
 吖	a	3034
 阿	a	83831
-啊	a	84102
+啊	a	84103
 餲	ai	0
 溰	ai	0
 鴱	ai	1
@@ -24141,7 +24144,7 @@ sort: by_weight
 诞生	dan sheng	2355
 单是	dan shi	181
 胆识	dan shi	182
-但是	dan shi	4830158
+但是	dan shi	4830497
 单手	dan shou	395
 单数	dan shu	135
 淡水	dan shui	346
@@ -25447,7 +25450,7 @@ sort: by_weight
 多出	duo chu	13435
 多杀	duo sha	182
 躲闪	duo shan	219
-多少	duo shao	4830495
+多少	duo shao	4830496
 多食	duo shi	126
 多事	duo shi	213
 多时	duo shi	4828395
@@ -26218,7 +26221,7 @@ sort: by_weight
 天极	tian ji	297
 天际	tian ji	18515
 天价	tian jia	543
-添加	tian jia	18628
+添加	tian jia	18629
 田间	tian jian	472
 天骄	tian jiao	181
 天降	tian jiang	117
@@ -31994,7 +31997,7 @@ sort: by_weight
 划破	hua po	181
 滑坡	hua po	418
 华美	hua mei	296
-画面	hua mian	665154
+画面	hua mian	665465
 化名	hua ming	665097
 花木	hua mu	274
 画法	hua fa	108
@@ -38352,7 +38355,7 @@ sort: by_weight
 县市	xian shi	380
 先是	xian shi	1348
 现实	xian shi	12054
-显示	xian shi	246932
+显示	xian shi	246933
 娴熟	xian shu	269
 先说	xian shuo	622
 显然	xian ran	5436
@@ -38364,7 +38367,7 @@ sort: by_weight
 陷入	xian ru	2883
 闲杂	xian za	246280
 先在	xian zai	442
-现在	xian zai	246940
+现在	xian zai	246941
 仙子	xian zi	712
 先走	xian zou	246608
 先祖	xian zu	136
@@ -43622,7 +43625,7 @@ sort: by_weight
 上文	shang wen	194
 上尉	shang wei	176
 上位	shang wei	205
-尚未	shang wei	3648
+尚未	shang wei	1181876
 尚无	shang wu	415
 商务	shang wu	6795
 上午	shang wu	10354
@@ -49235,7 +49238,7 @@ sort: by_weight
 一匹	yi pi	388
 一批	yi pi	5013
 一篇	yi pian	3806
-一片	yi pian	614405
+一片	yi pian	614406
 一票	yi piao	734
 一瞥	yi pie	158
 一拼	yi pin	222
@@ -59651,7 +59654,7 @@ sort: by_weight
 未知数	wei zhi shu	213
 胃肠道	wei chang dao	208
 未成年	wei cheng nian	1276
-为什么	wei shen me	1193447
+为什么	wei shen me	1193448
 卫生部	wei sheng bu	806
 卫生间	wei sheng jian	1359
 卫生巾	wei sheng jin	263
