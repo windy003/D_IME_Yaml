@@ -21,7 +21,8 @@ sort: by_weight
 
 
 
-当前时间	dang qian shi jian	1
+效果是	xiao guo shi	1
+当前时间	dang qian shi jian	131
 很好用	hen hao yong	761
 处理掉	chu li diao	1
 上滑	shang hua	1
@@ -1285,7 +1286,7 @@ sort: by_weight
 内联汇编	nei lian hui bian	3
 内联	nei lian	2
 奇偶	ji ou	2
-并没有	bin mei you	205
+并没有	bin mei you	206
 描述符	miao shu fu	21
 全局描述符表	quan ju miao shu fu biao	20
 腐竹	fu zhu	69539
@@ -4081,7 +4082,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830610
+的	de	4830612
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -7270,7 +7271,7 @@ sort: by_weight
 歌	ge	246270
 格	ge	246139
 各	ge	246319
-个	ge	246351
+个	ge	246353
 揯	gen	0
 茛	gen	6
 亘	gen	63
@@ -12493,7 +12494,7 @@ sort: by_weight
 折	zhe	3927
 者	zhe	975885
 着	zhe	976048
-这	zhe	976276
+这	zhe	976279
 黰	zhen	0
 蜄	zhen	0
 縥	zhen	0
@@ -12867,7 +12868,7 @@ sort: by_weight
 指	zhi	8783
 值	zhi	976210
 至	zhi	17782
-只	zhi	976275
+只	zhi	976278
 之	zhi	975925
 駎	zhou	0
 駲	zhou	0
@@ -15076,7 +15077,7 @@ sort: by_weight
 资	zi	1203
 紫	zi	3099
 自	zi	975111
-字	zi	976213
+字	zi	976280
 子	zi	976137
 黀	zou	0
 齱	zou	0
@@ -18192,7 +18193,7 @@ sort: by_weight
 呵	a	337
 吖	a	3034
 阿	a	83831
-啊	a	84103
+啊	a	84104
 餲	ai	0
 溰	ai	0
 鴱	ai	1
@@ -30347,7 +30348,7 @@ sort: by_weight
 个子	ge zi	696
 格子	ge zi	706
 鸽子	ge zi	835
-各自	ge zi	246249
+各自	ge zi	246306
 各组	ge zu	162
 各族	ge zu	164
 各村	ge cun	170
@@ -36440,7 +36441,7 @@ sort: by_weight
 缺货	que huo	398
 却见	que jian	183
 缺钱	que qian	416
-确切	que qie	1214
+确切	que qie	331078
 缺血	que xue	162
 缺席	que xi	550
 缺陷	que xian	2590
@@ -38355,7 +38356,7 @@ sort: by_weight
 县市	xian shi	380
 先是	xian shi	1348
 现实	xian shi	12054
-显示	xian shi	246933
+显示	xian shi	246934
 娴熟	xian shu	269
 先说	xian shuo	622
 显然	xian ran	5436
@@ -44388,7 +44389,7 @@ sort: by_weight
 世间	shi jian	1387
 实践	shi jian	7027
 事件	shi jian	1182341
-时间	shi jian	1182386
+时间	shi jian	1182470
 市郊	shi jiao	149
 视角	shi jiao	1258
 是将	shi jiang	128
@@ -51738,7 +51739,7 @@ sort: by_weight
 我所	wo suo	1022
 我愿	wo yuan	305
 我院	wo yuan	691
-我要	wo yao	1193457
+我要	wo yao	1193458
 我也	wo ye	1193302
 我已	wo yi	624
 我一	wo yi	19518
