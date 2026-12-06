@@ -18,7 +18,10 @@ sort: by_weight
 
 
 
-标签页	biao qian ye	1
+
+
+子标签	zhi biao qian	1
+标签页	biao qian ye	369
 录音文件	lu yin wen jian	2
 充电状态	cong dian zuang tai	3
 充电中	cong dian zong	253
@@ -3603,7 +3606,7 @@ sort: by_weight
 肥	fei	2808
 费	fei	69691
 飞	fei	11468
-非	fei	69806
+非	fei	69807
 覅	fiao	6
 坲	fo	1
 仏	fo	4
@@ -4061,7 +4064,7 @@ sort: by_weight
 刀	dao	4829122
 倒	dao	4828443
 道	dao	4828646
-到	dao	4830583
+到	dao	4830602
 淂	de	23
 悳	de	27
 徳	de	41
@@ -4070,7 +4073,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830600
+的	de	4830605
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -4369,7 +4372,7 @@ sort: by_weight
 逗	dou	1784
 豆	dou	4828411
 斗	dou	4829646
-都	dou	4830461
+都	dou	4830606
 鶫	dong	0
 駧	dong	0
 霘	dong	0
@@ -12856,7 +12859,7 @@ sort: by_weight
 指	zhi	8783
 值	zhi	976210
 至	zhi	17782
-只	zhi	976187
+只	zhi	976275
 之	zhi	975925
 駎	zhou	0
 駲	zhou	0
@@ -14378,7 +14381,7 @@ sort: by_weight
 市	shi	1181965
 使	shi	34422
 事	shi	1182279
-时	shi	1182490
+时	shi	1182512
 是	shi	1182510
 獣	shou	4
 綬	shou	5
@@ -18003,7 +18006,7 @@ sort: by_weight
 喂	wei	3754
 位	wei	1193216
 未	wei	1193441
-为	wei	1193461
+为	wei	1193462
 薶	wo	0
 捰	wo	0
 婐	wo	0
@@ -19828,7 +19831,7 @@ sort: by_weight
 并举	bing ju	296
 摒弃	bing qi	300
 兵器	bing qi	536
-并且	bing qie	17825
+并且	bing qie	17827
 并请	bing qing	144
 病情	bing qing	1621
 冰雪	bing xue	750
@@ -23921,7 +23924,7 @@ sort: by_weight
 带兵	dai bing	118
 代步	dai bu	152
 逮捕	dai bu	800
-代码	dai ma	4830372
+代码	dai ma	4830373
 怠慢	dai man	186
 待命	dai ming	232
 代发	dai fa	146
@@ -24785,7 +24788,7 @@ sort: by_weight
 电极	dian ji	413
 惦记	dian ji	607
 电机	dian ji	1202
-点击	dian ji	4830542
+点击	dian ji	4830543
 店家	dian jia	317
 电价	dian jia	4829997
 电教	dian jiao	110
@@ -26118,7 +26121,7 @@ sort: by_weight
 提神	ti shen	182
 替身	ti shen	291
 提升	ti sheng	9608
-提示	ti shi	344110
+提示	ti shi	344112
 替人	ti ren	116
 提早	ti zao	578
 蹄子	ti zi	106
@@ -29457,7 +29460,7 @@ sort: by_weight
 路演	lu yan	204
 路易	lu yi	148
 陆毅	lu yi	223
-录音	lu yin	1500790
+录音	lu yin	1500793
 录影	lu ying	121
 露营	lu ying	192
 陆游	lu you	158
@@ -31742,7 +31745,7 @@ sort: by_weight
 可依	ke yi	135
 可疑	ke yi	798
 刻意	ke yi	1693
-可以	ke yi	304783
+可以	ke yi	304784
 刻有	ke you	128
 可由	ke you	272
 可有	ke you	304390
@@ -34355,7 +34358,7 @@ sort: by_weight
 几次	ji ci	5197
 急促	ji cu	364
 记错	ji cuo	680
-计算	ji suan	558574
+计算	ji suan	558870
 祭司	ji si	150
 急死	ji si	228
 祭祀	ji si	602
@@ -35647,7 +35650,7 @@ sort: by_weight
 尽心	jin xin	158
 尽兴	jin xing	273
 金星	jin xing	425
-进行	jin xing	558842
+进行	jin xing	558844
 锦绣	jin xiu	346
 进修	jin xiu	480
 仅需	jin xu	179
@@ -37085,7 +37088,7 @@ sort: by_weight
 切割	qie ge	20473
 切开	qie kai	330897
 切口	qie kou	220
-切换	qie huan	4386
+切换	qie huan	4388
 切合	qie he	236
 切记	qie ji	403
 切忌	qie ji	412
@@ -43546,7 +43549,7 @@ sort: by_weight
 上周	shang zhou	3323
 上桌	shang zhuo	118
 上船	shang chuan	153
-上传	shang chuan	1182043
+上传	shang chuan	1182461
 上床	shang chuang	1348
 上场	shang chang	1009
 商场	shang chang	2840
@@ -45473,7 +45476,7 @@ sort: by_weight
 人行	ren hang	185
 仁和	ren he	123
 人和	ren he	255
-任何	ren he	1500632
+任何	ren he	1500846
 人很	ren hen	127
 人会	ren hui	450
 人均	ren jun	1859
@@ -46503,7 +46506,7 @@ sort: by_weight
 总管	zong guan	318
 纵观	zong guan	374
 总工	zong gong	105
-总共	zong gong	976108
+总共	zong gong	976258
 总归	zong gui	734
 总行	zong hang	475
 总和	zong he	445
@@ -51287,7 +51290,7 @@ sort: by_weight
 问及	wen ji	341
 文集	wen ji	589
 稳健	wen jian	1173
-文件	wen jian	1193428
+文件	wen jian	1193429
 文教	wen jiao	143
 温江	wen jiang	133
 文静	wen jing	377
@@ -55337,7 +55340,7 @@ sort: by_weight
 快递费	kuai di fei	304723
 会计学	kuai ji xue	108
 会计师	kuai ji shi	418
-快捷键	kuai jie jian	788
+快捷键	kuai jie jian	790
 快节奏	kuai jie zou	160
 快车道	kuai che dao	130
 快餐店	kuai can dian	169
@@ -59598,7 +59601,7 @@ sort: by_weight
 文化人	wen hua ren	159
 温家宝	wen jia bao	1306
 文件名	wen jian ming	1049
-文件夹	wen jian jia	1193109
+文件夹	wen jian jia	1193110
 文学家	wen xue jia	220
 文学奖	wen xue jiang	106
 文学史	wen xue shi	144
