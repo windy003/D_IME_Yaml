@@ -19,7 +19,8 @@ sort: by_weight
 
 
 
-等同与	deng tong yu	1
+已经是	yi jin shi	1
+等同与	deng tong yu	2
 只处理	zhi chu li	976252
 光标按钮	guang biao an niu	2
 不应该	bu yin gai	222
@@ -604,7 +605,7 @@ sort: by_weight
 舞圣原	wu sheng yuan	1
 安靖	an jin	1
 这段文字中	zhe duan wen zhi zong	1
-这段	zhe duan	975999
+这段	zhe duan	976160
 通配符	tong pei fu	2
 流川莉央	liu cuan li yang	1
 挂面	gua mian	1
@@ -663,9 +664,9 @@ sort: by_weight
 转人工	zuan ren gong	975578
 也没有	ye mei you	614707
 问下	wen xia	1193095
-无用的	wu yong de	3
+无用的	wu yong de	4
 删除了无用的文件夹	san chu le wu yong de wen jian jia	1
-删除了	san chu le	1078
+删除了	san chu le	1079
 网上的	wang shang de	1
 谁明浪子心	sui min lang zi xin	1181679
 把这段英文注释转为中文	ba zhe duan yin wen zhu shi zuan wei zong wen	1
@@ -721,7 +722,7 @@ sort: by_weight
 府西	fu xi	1
 府西社区	fu xi se qu	1
 周丰华	zhou feng hua	1
-这段代码	zhe duan dai ma	3
+这段代码	zhe duan dai ma	4
 这段代码中的	zhe duan dai ma zong de	3
 轻量	qin liang	37946
 什么价格	sheng mo jia ge	1182163
@@ -1468,8 +1469,8 @@ sort: by_weight
 硬删除	yin san chua	207
 软删除	ruan san chu	136
 删了	san le	1371硬删除	yin san chua	100
-这里的	zhe li de	976253
-是什么意思	shi sheng mo yi si	1182498
+这里的	zhe li de	976255
+是什么意思	shi sheng mo yi si	1182499
 加了	jia le	558869
 树状结构	shu zhuang jie gou	100
 时间戳	shi jian cuo	798
@@ -1485,7 +1486,7 @@ sort: by_weight
 这样子	zhe yang zhi	975859
 是什么	shi sheng mo	1182510
 简拼	jian pin	4643
-安卓	an zhuo	84113
+安卓	an zhuo	84114
 就这样子	jiu zhe yang zhi	100
 鼥	ba	0
 釛	ba	0
@@ -3851,7 +3852,7 @@ sort: by_weight
 椴	duan	61
 缎	duan	105
 锻	duan	114
-端	duan	4830609
+端	duan	4830686
 断	duan	4835
 短	duan	4828920
 段	duan	4829364
@@ -4113,7 +4114,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830684
+的	de	4830687
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -8872,7 +8873,7 @@ sort: by_weight
 辉	hui	2272
 灰	hui	208392
 回	hui	665332
-会	hui	665542
+会	hui	665550
 錈	juan	0
 絭	juan	1
 裐	juan	1
@@ -14884,7 +14885,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976257
 再	zai	976312
-在	zai	976314
+在	zai	976316
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -21750,7 +21751,7 @@ sort: by_weight
 每一	mei yi	326127
 魅影	mei ying	134
 美英	mei ying	191
-没有	mei you	326153
+没有	mei you	326154
 没用	mei yong	326147
 美玉	mei yu	113
 美语	mei yu	128
@@ -22121,7 +22122,7 @@ sort: by_weight
 摩托	mo tuo	846
 魔女	mo nv	358
 磨难	mo nan	409
-模拟	mo ni	325818
+模拟	mo ni	326053
 默念	mo nian	149
 末年	mo nian	191
 抹了	mo le	136
@@ -22417,7 +22418,7 @@ sort: by_weight
 发烧	fa shao	1420
 发射	fa she	2059
 发声	fa sheng	286
-发生	fa sheng	69733
+发生	fa sheng	69799
 法式	fa shi	154
 发誓	fa shi	976
 法师	fa shi	5657
@@ -23376,7 +23377,7 @@ sort: by_weight
 富饶	fu rao	105
 妇人	fu ren	455
 富人	fu ren	1073
-夫人	fu ren	2648
+夫人	fu ren	11967
 芙蓉	fu rong	900
 复杂	fu za	69533
 浮在	fu zai	125
@@ -23964,7 +23965,7 @@ sort: by_weight
 带兵	dai bing	118
 代步	dai bu	152
 逮捕	dai bu	800
-代码	dai ma	4830654
+代码	dai ma	4830656
 怠慢	dai man	186
 待命	dai ming	232
 代发	dai fa	146
@@ -28755,7 +28756,7 @@ sort: by_weight
 连结	lian jie	259
 联接	lian jie	281
 廉洁	lian jie	335
-连接	lian jie	1500806
+连接	lian jie	1500808
 链接	lian jie	1500705
 炼金	lian jin	370
 练就	lian jiu	207
@@ -34692,7 +34693,7 @@ sort: by_weight
 兼并	jian bing	392
 肩部	jian bu	172
 减排	jian pai	694
-键盘	jian pan	4644
+键盘	jian pan	4645
 健脾	jian pi	215
 建平	jian ping	193
 简朴	jian pu	156
@@ -37251,7 +37252,7 @@ sort: by_weight
 蜻蜓	qing ting	315
 倾听	qing ting	815
 青铜	qing tong	401
-请你	qing ni	331118
+请你	qing ni	331119
 青年	qing nian	5276
 青鸟	qing niao	225
 请您	qing nin	4652
@@ -37282,7 +37283,7 @@ sort: by_weight
 轻工	qing gong	214
 轻轨	qing gui	381
 轻狂	qing kuang	250
-情况	qing kuang	331123
+情况	qing kuang	331125
 轻快	qing kuai	336
 请看	qing kan	688
 请客	qing ke	2033
@@ -40384,7 +40385,7 @@ sort: by_weight
 褶皱	zhe zhou	371
 这周	zhe zhou	1882
 折中	zhe zhong	110
-这种	zhe zhong	975677
+这种	zhe zhong	976203
 遮住	zhe zhu	394
 这场	zhe chang	2763
 这车	zhe che	298
@@ -43406,7 +43407,7 @@ sort: by_weight
 擅长	shan chang	1555
 山城	shan cheng	198
 闪出	shan chu	107
-删除	shan chu	1182463
+删除	shan chu	1182465
 杉杉	shan shan	136
 姗姗	shan shan	200
 珊珊	shan shan	206
@@ -43457,7 +43458,7 @@ sort: by_weight
 上马	shang ma	437
 商贸	shang mao	837
 上门	shang men	1181593
-上面	shang mian	1182528
+上面	shang mian	1182531
 商贩	shang fan	220
 上访	shang fang	669
 上方	shang fang	1271
@@ -49811,7 +49812,7 @@ sort: by_weight
 一死	yi si	213
 疑似	yi si	464
 一丝	yi si	2338
-意思	yi si	614754
+意思	yi si	614758
 一艘	yi sou	485
 移送	yi song	259
 一所	yi suo	1122
@@ -52294,7 +52295,7 @@ sort: by_weight
 案情	an qing	360
 安溪	an xi	116
 安息	an xi	230
-按下	an xia	83916
+按下	an xia	83917
 岸线	an xian	112
 暗香	an xiang	146
 安详	an xiang	290
@@ -58099,7 +58100,7 @@ sort: by_weight
 世博会	shi bo hui	302
 示波器	shi bo qi	168
 时不时	shi bu shi	933
-是不是	shi bu shi	1182444
+是不是	shi bu shi	1182445
 适配器	shi pei qi	353
 使皮肤	shi pi fu	420
 视频网	shi pin wang	205
