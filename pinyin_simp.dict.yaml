@@ -19,9 +19,8 @@ sort: by_weight
 
 
 
-
-
-只处理	zhi chu li	1
+等同与	deng tong yu	1
+只处理	zhi chu li	976252
 光标按钮	guang biao an niu	2
 不应该	bu yin gai	222
 选择模式	xuan zhe mo shi	2
@@ -1197,7 +1196,7 @@ sort: by_weight
 华隆	hua rong	665047
 短时间	duan shi jian	1
 毫秒数	hao miao shu	222
-是怎么	shi zheng mo	1181286
+是怎么	shi zheng mo	1181287
 怎么样子	zheng mo yang zhi	1
 怎么样子的	zheng mo yang zhi de	4
 相当于	xiang dang yu	1
@@ -1350,7 +1349,7 @@ sort: by_weight
 十六进制	shi liu jin zhi	202
 十进制	shi jin zhi	1285
 机器码	ji qi ma	346
-不需要	bu xu yao	590772
+不需要	bu xu yao	591228
 在这里	zai zhe li	975116
 这段文字中的	zhe duan wen zhi zong de	976249
 开恩	kai en	304750
@@ -1486,7 +1485,7 @@ sort: by_weight
 这样子	zhe yang zhi	975859
 是什么	shi sheng mo	1182510
 简拼	jian pin	4643
-安卓	an zhuo	84112
+安卓	an zhuo	84113
 就这样子	jiu zhe yang zhi	100
 鼥	ba	0
 釛	ba	0
@@ -4114,7 +4113,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830679
+的	de	4830684
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -5376,7 +5375,7 @@ sort: by_weight
 纳	na	2103
 哪	na	1500809
 拿	na	1500511
-那	na	1500856
+那	na	1500857
 錼	nai	1
 耏	nai	1
 釢	nai	1
@@ -6057,7 +6056,7 @@ sort: by_weight
 叻	le	827
 勒	le	3034
 乐	le	1500402
-了	le	1500858
+了	le	1500859
 踜	leng	0
 薐	leng	1
 睖	leng	1
@@ -14423,7 +14422,7 @@ sort: by_weight
 使	shi	34422
 事	shi	1182279
 时	shi	1182539
-是	shi	1182549
+是	shi	1182550
 獣	shou	4
 綬	shou	5
 獸	shou	13
@@ -20057,7 +20056,7 @@ sort: by_weight
 不妨	bu fang	2367
 部份	bu fen	992
 不分	bu fen	1123
-部分	bu fen	591259
+部分	bu fen	591260
 布冯	bu feng	154
 不菲	bu fei	448
 不复	bu fu	188
@@ -29740,7 +29739,7 @@ sort: by_weight
 观望	guan wang	1431
 关爱	guan ai	1140
 广本	guang ben	158
-光标	guang biao	246196
+光标	guang biao	246197
 光波	guang bo	108
 广博	guang bo	136
 广播	guang bo	1951
@@ -32050,7 +32049,7 @@ sort: by_weight
 花掉	hua diao	250
 划定	hua ding	337
 话都	hua dou	137
-滑动	hua dong	665520
+滑动	hua dong	665521
 华东	hua dong	942
 花都	hua du	272
 花朵	hua duo	929
@@ -35338,7 +35337,7 @@ sort: by_weight
 解密	jie mi	614
 洁面	jie mian	225
 截面	jie mian	261
-界面	jie mian	558861
+界面	jie mian	558862
 芥末	jie mo	154
 揭幕	jie mu	224
 节目	jie mu	8960
@@ -37129,7 +37128,7 @@ sort: by_weight
 切割	qie ge	20473
 切开	qie kai	330897
 切口	qie kou	220
-切换	qie huan	4391
+切换	qie huan	4392
 切合	qie he	236
 切记	qie ji	403
 切忌	qie ji	412
@@ -37703,7 +37702,7 @@ sort: by_weight
 选人	xuan ren	169
 悬在	xuan zai	157
 玄奘	xuan zang	139
-选择	xuan ze	246962
+选择	xuan ze	246963
 选自	xuan zi	117
 选材	xuan cai	155
 轩辕	xuan yuan	478
@@ -38579,7 +38578,7 @@ sort: by_weight
 小姑	xiao gu	108
 小郭	xiao guo	211
 小国	xiao guo	250
-效果	xiao guo	246848
+效果	xiao guo	246849
 小鬼	xiao gui	687
 小块	xiao kuai	419
 小卡	xiao ka	135
@@ -40326,14 +40325,14 @@ sort: by_weight
 这轮	zhe lun	157
 这类	zhe lei	975694
 哲理	zhe li	478
-这里	zhe li	976303
+这里	zhe li	976305
 这俩	zhe lia	186
 着脸	zhe lian	375
 这辆	zhe liang	273
 这两	zhe liang	1408
 遮盖	zhe gai	975375
 这歌	zhe ge	288
-这个	zhe ge	976285
+这个	zhe ge	976286
 这跟	zhe gen	232
 这根	zhe gen	246
 这更	zhe geng	107
@@ -42964,7 +42963,7 @@ sort: by_weight
 除了	chu le	127083
 矗立	chu li	221
 出力	chu li	384
-处理	chu li	127081
+处理	chu li	127155
 初恋	chu lian	1092
 储量	chu liang	500
 出笼	chu long	108
@@ -44476,7 +44475,7 @@ sort: by_weight
 时限	shi xian	470
 视线	shi xian	1181496
 事先	shi xian	2183
-实现	shi xian	1182534
+实现	shi xian	1182535
 时效	shi xiao	258
 实效	shi xiao	492
 失效	shi xiao	1182469
@@ -46801,7 +46800,7 @@ sort: by_weight
 做一	zuo yi	152
 左翼	zuo yi	263
 座椅	zuo yi	975101
-左右	zuo you	976304
+左右	zuo you	976305
 作用	zuo yong	975970
 做完	zuo wan	2545
 昨晚	zuo wan	5991
@@ -49358,7 +49357,7 @@ sort: by_weight
 异动	yi dong	240
 一动	yi dong	438
 一栋	yi dong	523
-移动	yi dong	614757
+移动	yi dong	614758
 一睹	yi du	194
 一度	yi du	2433
 亿多	yi duo	189
@@ -58100,7 +58099,7 @@ sort: by_weight
 世博会	shi bo hui	302
 示波器	shi bo qi	168
 时不时	shi bu shi	933
-是不是	shi bu shi	1182442
+是不是	shi bu shi	1182444
 适配器	shi pei qi	353
 使皮肤	shi pi fu	420
 视频网	shi pin wang	205
