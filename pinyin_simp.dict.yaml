@@ -18,9 +18,12 @@ sort: by_weight
 
 
 
-全屏浏览	quan pin liu lan	1
+
+多端开发	duo duan kai fa	1
+多端	duo duan	1
+全屏浏览	quan pin liu lan	2
 内边距	nei bian ju	2333
-全屏编辑	quan pin bian ji	2
+全屏编辑	quan pin bian ji	3
 全屏按钮	quan pin an niu	2
 感谢父神	gan xie fu sheng	1
 用户态	yong hu tai	614848
@@ -2803,7 +2806,7 @@ sort: by_weight
 妈	ma	9875
 马	ma	325618
 嘛	ma	70738
-吗	ma	326212
+吗	ma	326213
 鷶	mai	0
 嘪	mai	1
 霢	mai	1
@@ -4165,7 +4168,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830818
+的	de	4830819
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -18276,7 +18279,7 @@ sort: by_weight
 呵	a	337
 吖	a	3034
 阿	a	83831
-啊	a	84139
+啊	a	84144
 餲	ai	0
 溰	ai	0
 鴱	ai	1
@@ -18365,7 +18368,7 @@ sort: by_weight
 案	an	4805
 安	an	84044
 俺	an	16897
-按	an	84140
+按	an	84142
 醠	ang	0
 骯	ang	1
 昻	ang	2
@@ -22222,7 +22225,7 @@ sort: by_weight
 魔神	mo shen	184
 陌生	mo sheng	3302
 漠视	mo shi	324
-模式	mo shi	326172
+模式	mo shi	326174
 没收	mo shou	787
 魔兽	mo shou	3768
 莫属	mo shu	212
@@ -31837,7 +31840,7 @@ sort: by_weight
 可依	ke yi	135
 可疑	ke yi	798
 刻意	ke yi	1693
-可以	ke yi	304809
+可以	ke yi	304810
 刻有	ke you	128
 可由	ke you	272
 可有	ke you	304390
@@ -40384,7 +40387,7 @@ sort: by_weight
 这两	zhe liang	1408
 遮盖	zhe gai	975375
 这歌	zhe ge	288
-这个	zhe ge	976386
+这个	zhe ge	976388
 这跟	zhe gen	232
 这根	zhe gen	246
 这更	zhe geng	107
@@ -41264,7 +41267,7 @@ sort: by_weight
 之忧	zhi you	135
 挚友	zhi you	140
 之友	zhi you	142
-只有	zhi you	976298
+只有	zhi you	976393
 之用	zhi yong	469
 只用	zhi yong	975494
 之语	zhi yu	148
@@ -43458,7 +43461,7 @@ sort: by_weight
 擅长	shan chang	1555
 山城	shan cheng	198
 闪出	shan chu	107
-删除	shan chu	1182473
+删除	shan chu	1182474
 杉杉	shan shan	136
 姗姗	shan shan	200
 珊珊	shan shan	206
@@ -44527,7 +44530,7 @@ sort: by_weight
 时限	shi xian	470
 视线	shi xian	1181496
 事先	shi xian	2183
-实现	shi xian	1182575
+实现	shi xian	1182603
 时效	shi xiao	258
 实效	shi xiao	492
 失效	shi xiao	1182469
