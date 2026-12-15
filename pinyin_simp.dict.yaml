@@ -19,7 +19,8 @@ sort: by_weight
 
 
 
-你在做什么	ni zai zuo sheng mo	1
+用哪个版本	yong na ge ban ben	1
+你在做什么	ni zai zuo sheng mo	2
 这些信息	zhe xie xin xi	1
 项目目录	xiang mu mu lu	2
 反一下	fan yi xia	2
@@ -1463,7 +1464,7 @@ sort: by_weight
 返回键	fan hui jian	20
 我说的	wo suo de	1193213
 捞女	lao nv	200
-添加了	tian jia le	213
+添加了	tian jia le	214
 都可以	dou ke yi	4830091
 不就是	bu jiu shi	200
 房颤	fang can	200
@@ -1592,8 +1593,8 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591335
-吧	ba	591328
+把	ba	591337
+吧	ba	591338
 竡	bai	0
 拝	bai	2
 擘	bai	3
@@ -1731,7 +1732,7 @@ sort: by_weight
 暴	bao	1813
 爆	bao	4354
 保	bao	590784
-抱	bao	591190
+抱	bao	591336
 宝	bao	5580
 报	bao	590973
 包	bao	591129
@@ -4177,7 +4178,7 @@ sort: by_weight
 德	de	7178
 地	de	4830112
 得	de	4829502
-的	de	4830837
+的	de	4830839
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -4731,7 +4732,7 @@ sort: by_weight
 塌	ta	503
 踏	ta	815
 塔	ta	3616
-它	ta	344140
+它	ta	344144
 她	ta	344071
 他	ta	344083
 鮐	tai	0
@@ -5439,7 +5440,7 @@ sort: by_weight
 纳	na	2103
 哪	na	1500809
 拿	na	1500511
-那	na	1500875
+那	na	1500884
 錼	nai	1
 耏	nai	1
 釢	nai	1
@@ -6120,7 +6121,7 @@ sort: by_weight
 叻	le	827
 勒	le	3034
 乐	le	1500402
-了	le	1500885
+了	le	1500886
 踜	leng	0
 薐	leng	1
 睖	leng	1
@@ -13075,7 +13076,7 @@ sort: by_weight
 钟	zhong	976029
 重	zhong	243218
 种	zhong	976128
-中	zhong	976404
+中	zhong	976408
 麆	zhu	0
 壴	zhu	0
 鮢	zhu	0
@@ -14674,7 +14675,7 @@ sort: by_weight
 壤	rang	96
 嚷	rang	201
 讓	rang	311
-让	rang	1500852
+让	rang	1500868
 隢	rao	0
 襓	rao	1
 犪	rao	2
@@ -14948,7 +14949,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976333
 再	zai	976349
-在	zai	976405
+在	zai	976406
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -17495,7 +17496,7 @@ sort: by_weight
 拥	yong	801
 勇	yong	1939
 永	yong	2712
-用	yong	614859
+用	yong	614862
 稶	yu	0
 軉	yu	0
 礖	yu	0
@@ -18849,7 +18850,7 @@ sort: by_weight
 百万	bai wan	1647
 百位	bai wei	109
 斑斑	ban ban	494
-版本	ban ben	591257
+版本	ban ben	591258
 半杯	ban bei	105
 半边	ban bian	236
 斑驳	ban bo	188
@@ -19072,7 +19073,7 @@ sort: by_weight
 报料	bao liao	237
 爆料	bao liao	478
 爆裂	bao lie	180
-保留	bao liu	591065
+保留	bao liu	591303
 暴露	bao lu	22018
 保罗	bao luo	591284
 报关	bao guan	705
@@ -22313,7 +22314,7 @@ sort: by_weight
 母牛	mu niu	251
 木兰	mu lan	245
 牡蛎	mu li	108
-目录	mu lu	326068
+目录	mu lu	326069
 木瓜	mu gua	394
 目光	mu guang	3792
 木棍	mu gun	159
@@ -26317,7 +26318,7 @@ sort: by_weight
 天极	tian ji	297
 天际	tian ji	18515
 天价	tian jia	543
-添加	tian jia	18641
+添加	tian jia	18642
 田间	tian jian	472
 天骄	tian jiao	181
 天降	tian jiang	117
@@ -27204,7 +27205,7 @@ sort: by_weight
 哪敢	na gan	171
 拿个	na ge	557
 哪个	na ge	1500831
-那个	na ge	1500866
+那个	na ge	1500869
 那根	na gen	354
 拿给	na gei	232
 那股	na gu	264
@@ -32655,7 +32656,7 @@ sort: by_weight
 海参	hai shen	234
 还剩	hai sheng	525
 海事	hai shi	364
-还是	hai shi	665511
+还是	hai shi	665514
 还说	hai shuo	2926
 海水	hai shui	1027
 还让	hai rang	244
@@ -38894,7 +38895,7 @@ sort: by_weight
 相片	xiang pian	2067
 想买	xiang mai	1319
 相貌	xiang mao	686
-项目	xiang mu	246989
+项目	xiang mu	246990
 想法	xiang fa	11816
 襄樊	xiang fan	385
 相反	xiang fan	2292
@@ -44797,7 +44798,7 @@ sort: by_weight
 手臂	shou bi	1305
 收编	shou bian	109
 手边	shou bian	225
-手表	shou biao	1182541
+手表	shou biao	1182543
 手柄	shou bing	711
 首播	shou bo	211
 手部	shou bu	160
