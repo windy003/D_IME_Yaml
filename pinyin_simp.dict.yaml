@@ -18,8 +18,9 @@ sort: by_weight
 
 
 
-
-已执行	yi zhi xin	1
+已开灯	yi kai deng	1
+已关灯	yi guan deng	1
+已执行	yi zhi xin	801
 好过点	hao guo dian	1
 感谢父神	gan xie fu sheng	246379
 技术原理	ji shu yuan li	32
@@ -3452,7 +3453,7 @@ sort: by_weight
 罚	fa	1329
 伐	fa	10721
 法	fa	69516
-发	fa	69805
+发	fa	69820
 鷭	fan	0
 鱕	fan	0
 滼	fan	0
@@ -4208,7 +4209,7 @@ sort: by_weight
 瞪	deng	457
 邓	deng	4829731
 登	deng	3026
-灯	deng	4376
+灯	deng	4830853
 等	deng	4830833
 得	dei	13791
 梊	di	0
@@ -11695,7 +11696,7 @@ sort: by_weight
 咁	xian	5076
 现	xian	246844
 县	xian	7573
-线	xian	246985
+线	xian	246994
 先	xian	246980
 鷍	xiao	0
 痚	xiao	0
@@ -17127,7 +17128,7 @@ sort: by_weight
 亦	yi	614301
 易	yi	6119
 亿	yi	8567
-已	yi	613925
+已	yi	614864
 以	yi	614841
 一	yi	614548
 齦	yin	0
@@ -22466,7 +22467,7 @@ sort: by_weight
 法学	fa xue	675
 法系	fa xi	234
 罚下	fa xia	148
-发现	fa xian	69752
+发现	fa xian	69753
 发笑	fa xiao	174
 发些	fa xie	119
 发泄	fa xie	1674
@@ -25189,7 +25190,7 @@ sort: by_weight
 都吃	dou chi	256
 豆沙	dou sha	120
 斗士	dou shi	270
-都是	dou shi	4830159
+都是	dou shi	4830501
 兜售	dou shou	173
 都说	dou shuo	3488
 陡然	dou ran	197
@@ -29706,7 +29707,7 @@ sort: by_weight
 官府	guan fu	215
 管道	guan dao	1708
 管得	guan de	201
-关灯	guan deng	206
+关灯	guan deng	246310
 官邸	guan di	148
 观点	guan dian	9313
 关掉	guan diao	246308
@@ -31414,7 +31415,7 @@ sort: by_weight
 开放	kai fang	7133
 开封	kai feng	533
 开端	kai duan	345
-开打	kai da	304478
+开打	kai da	304813
 开刀	kai dao	320
 开导	kai dao	338
 开到	kai dao	836
@@ -31439,7 +31440,7 @@ sort: by_weight
 开裂	kai lie	236
 开路	kai lu	215
 开罗	kai luo	123
-开关	kai guan	304811
+开关	kai guan	304812
 开光	kai guang	115
 凯歌	kai ge	119
 开个	kai ge	1523
@@ -38460,7 +38461,7 @@ sort: by_weight
 县市	xian shi	380
 先是	xian shi	1348
 现实	xian shi	12054
-显示	xian shi	246966
+显示	xian shi	246967
 娴熟	xian shu	269
 先说	xian shuo	622
 显然	xian ran	5436
@@ -38472,7 +38473,7 @@ sort: by_weight
 陷入	xian ru	2883
 闲杂	xian za	246965
 先在	xian zai	442
-现在	xian zai	246984
+现在	xian zai	246985
 仙子	xian zi	712
 先走	xian zou	246608
 先祖	xian zu	136
@@ -45451,7 +45452,7 @@ sort: by_weight
 燃油	ran you	742
 然而	ran er	5807
 让步	rang bu	499
-让它	rang ta	1500268
+让它	rang ta	1500269
 让她	rang ta	1500231
 让他	rang ta	1500233
 让你	rang ni	11172
@@ -66683,5 +66684,5 @@ sort: by_weight
 宫保拼音	gong bao pin yin	100
 谢谢你	xie xie ni	100
 这样子	zhe yang zi	975829
-能不能	neng bu neng	1500812
+能不能	neng bu neng	1500813
 热重载	re zhong zai	100
