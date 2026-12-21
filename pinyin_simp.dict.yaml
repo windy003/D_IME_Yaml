@@ -17,9 +17,10 @@ sort: by_weight
 
 
 
-也做了	ye zuo le	1
-精小	jin xiao	558918
-精大	jin da	558905
+对应的	dui yin de	1
+也做了	ye zuo le	548
+精小	jin xiao	558920
+精大	jin da	558907
 能用吗	neng yong ma	1
 在中国	zai zong guo	976440
 会显示	hui xian shi	1
@@ -692,7 +693,7 @@ sort: by_weight
 犯的罪	fan de zui	1
 模式下	mo shi xia	2
 现在请你这样子	xian zai qin ni zhe yang zhi	9
-现在请你	xian zai qin ni	188
+现在请你	xian zai qin ni	189
 发生了	fa sheng le	302
 项目中	xiang mu zong	1083
 洪汗义	hong han yi	760
@@ -1647,7 +1648,7 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591362
+把	ba	591364
 吧	ba	591353
 竡	bai	0
 拝	bai	2
@@ -4232,7 +4233,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4830927
+的	de	4830930
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -4702,7 +4703,7 @@ sort: by_weight
 對	dui	576
 堆	dui	4828311
 队	dui	10367
-对	dui	4830756
+对	dui	4830931
 鷻	tuan	0
 鷒	tuan	0
 猯	tuan	1
@@ -7255,7 +7256,7 @@ sort: by_weight
 概	gai	48253
 钙	gai	1165
 盖	gai	4231
-改	gai	246385
+改	gai	246386
 该	gai	246288
 漧	gan	0
 灨	gan	0
@@ -8605,7 +8606,7 @@ sort: by_weight
 合	he	665396
 何	he	6636
 喝	he	15293
-和	he	665587
+和	he	665592
 拫	hen	2
 鞎	hen	3
 痕	hen	777
@@ -10048,7 +10049,7 @@ sort: by_weight
 京	jing	2347
 净	jing	2577
 景	jing	2819
-精	jing	558924
+精	jing	558930
 竟	jing	4453
 静	jing	4902
 经	jing	13284
@@ -16863,7 +16864,7 @@ sort: by_weight
 业	ye	5470
 叶	ye	404393
 页	ye	614468
-也	ye	614884
+也	ye	614885
 燡	yi	0
 齸	yi	0
 熪	yi	0
@@ -18904,7 +18905,7 @@ sort: by_weight
 百万	bai wan	1647
 百位	bai wei	109
 斑斑	ban ban	494
-版本	ban ben	591346
+版本	ban ben	591347
 半杯	ban bei	105
 半边	ban bian	236
 斑驳	ban bo	188
@@ -25695,7 +25696,7 @@ sort: by_weight
 兑奖	dui jiang	176
 对接	dui jie	786
 堆砌	dui qi	182
-对齐	dui qi	4828561
+对齐	dui qi	4828568
 对其	dui qi	4828560
 兑现	dui xian	908
 对象	dui xiang	4830107
@@ -25771,7 +25772,7 @@ sort: by_weight
 他妈	ta ma	2937
 它们	ta men	13087
 她们	ta men	343961
-他们	ta men	344065
+他们	ta men	344073
 塌方	ta fang	153
 它的	ta de	344116
 她的	ta de	343994
@@ -28269,7 +28270,7 @@ sort: by_weight
 蓝藻	lan zao	113
 篮子	lan zi	290
 懒散	lan san	336
-蓝色	lan se	1500794
+蓝色	lan se	1500798
 蓝牙	lan ya	1500208
 滥用	lan yong	694
 篮网	lan wang	114
@@ -30058,7 +30059,7 @@ sort: by_weight
 改用	gai yong	499
 改完	gai wan	33675
 该文	gai wen	206
-改为	gai wei	246379
+改为	gai wei	246380
 该案	gai an	321
 干杯	gan bei	124
 肝病	gan bing	238
@@ -30567,7 +30568,7 @@ sort: by_weight
 更能	geng neng	1081
 更令	geng ling	154
 更广	geng guang	200
-更改	geng gai	246224
+更改	geng gai	246225
 更高	geng gao	246170
 更贵	geng gui	152
 更快	geng kuai	7452
@@ -31474,7 +31475,7 @@ sort: by_weight
 楷体	kai ti	107
 开题	kai ti	321
 开庭	kai ting	452
-开头	kai tou	304680
+开头	kai tou	304681
 开通	kai tong	304539
 开脱	kai tuo	153
 开拓	kai tuo	1589
@@ -40451,7 +40452,7 @@ sort: by_weight
 这两	zhe liang	1408
 遮盖	zhe gai	975375
 这歌	zhe ge	288
-这个	zhe ge	976428
+这个	zhe ge	976429
 这跟	zhe gen	232
 这根	zhe gen	246
 这更	zhe geng	107
@@ -41853,7 +41854,7 @@ sort: by_weight
 主卧	zhu wo	137
 主儿	zhu er	126
 桌布	zhuo bu	108
-桌面	zhuo mian	976214
+桌面	zhuo mian	976215
 琢磨	zhuo mo	744
 捉弄	zhuo nong	230
 着力	zhuo li	1341
@@ -46448,7 +46449,7 @@ sort: by_weight
 姿态	zi tai	1619
 自提	zi ti	116
 自体	zi ti	138
-字体	zi ti	976207
+字体	zi ti	976208
 字条	zi tiao	131
 字头	zi tou	210
 自虐	zi nue	254
@@ -49734,7 +49735,7 @@ sort: by_weight
 以西	yi xi	400
 依稀	yi xi	527
 以下	yi xia	614149
-一下	yi xia	614872
+一下	yi xia	614873
 胰腺	yi xian	122
 一线	yi xian	614147
 一小	yi xiao	614500
@@ -55654,7 +55655,7 @@ sort: by_weight
 可塑性	ke su xing	114
 科索沃	ke suo wo	143
 客运站	ke yun zhan	244
-可以吗	ke yi ma	304744
+可以吗	ke yi ma	304745
 可以买	ke yi mai	422
 柯以敏	ke yi min	110
 可以放	ke yi fang	159
