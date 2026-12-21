@@ -18,8 +18,8 @@ sort: by_weight
 
 
 
-
-一个人	yi ge ren	1
+基比亚	ji bi ya	1
+一个人	yi ge ren	614888
 精字	jin zhi	1
 对应的	dui yin de	820
 也做了	ye zuo le	548
@@ -1581,7 +1581,7 @@ sort: by_weight
 有什么区别	you sheng mo qu bie	614743
 哈希表	ha xi biao	297
 哈希	ha xi	100
-上面说的	shang mian shuo de	1182637
+上面说的	shang mian shuo de	1182672
 你能举一个例子吗	ni neng ju yi ge li zhi ma	201
 可以删除吗	ke yi san chu ma	101
 选择范围	xuan zhe fan wei	200
@@ -1607,7 +1607,7 @@ sort: by_weight
 常用语	chang yong yu	328
 一定	yi din	614768
 这样子	zhe yang zhi	975869
-是什么	shi sheng mo	1182638
+是什么	shi sheng mo	1182673
 简拼	jian pin	4643
 安卓	an zhuo	84132
 就这样子	jiu zhe yang zhi	100
@@ -1652,7 +1652,7 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591366
+把	ba	591368
 吧	ba	591353
 竡	bai	0
 拝	bai	2
@@ -1879,7 +1879,7 @@ sort: by_weight
 背	bei	5608
 北	bei	6464
 呗	bei	591277
-被	bei	591356
+被	bei	591367
 滭	bi	0
 驆	bi	0
 鷝	bi	0
@@ -2006,7 +2006,7 @@ sort: by_weight
 逼	bi	3237
 笔	bi	3249
 必	bi	3878
-比	bi	591302
+比	bi	591369
 鴘	bian	0
 稨	bian	0
 汳	bian	0
@@ -4792,8 +4792,8 @@ sort: by_weight
 踏	ta	815
 塔	ta	3616
 它	ta	344148
-她	ta	344071
-他	ta	344083
+她	ta	344154
+他	ta	344153
 鮐	tai	0
 籉	tai	0
 箈	tai	0
@@ -5499,7 +5499,7 @@ sort: by_weight
 纳	na	2103
 哪	na	1500809
 拿	na	1500511
-那	na	1500889
+那	na	1500895
 錼	nai	1
 耏	nai	1
 釢	nai	1
@@ -6180,7 +6180,7 @@ sort: by_weight
 叻	le	827
 勒	le	3034
 乐	le	1500402
-了	le	1500901
+了	le	1500903
 踜	leng	0
 薐	leng	1
 睖	leng	1
@@ -9382,7 +9382,7 @@ sort: by_weight
 计	ji	2476
 吉	ji	2529
 继	ji	2685
-基	ji	3694
+基	ji	558931
 寄	ji	558535
 鸡	ji	4509
 极	ji	5429
@@ -10823,7 +10823,7 @@ sort: by_weight
 茄	qie	197
 窃	qie	249
 妾	qie	427
-切	qie	330992
+切	qie	331150
 且	qie	12175
 肣	qin	0
 雂	qin	0
@@ -16422,7 +16422,7 @@ sort: by_weight
 押	ya	2635
 雅	ya	2996
 牙	ya	3233
-亚	ya	614773
+亚	ya	614889
 压	ya	4148
 丫	ya	5309
 呀	ya	614582
@@ -18348,7 +18348,7 @@ sort: by_weight
 呵	a	337
 吖	a	3034
 阿	a	83831
-啊	a	84157
+啊	a	84159
 餲	ai	0
 溰	ai	0
 鴱	ai	1
@@ -28310,7 +28310,7 @@ sort: by_weight
 老伯	lao bo	200
 老牌	lao pai	469
 老潘	lao pan	130
-老婆	lao po	1500233
+老婆	lao po	1500902
 老马	lao ma	588
 老妈	lao ma	1500890
 老毛	lao mao	257
@@ -37197,7 +37197,7 @@ sort: by_weight
 枪击	qiang ji	256
 强加	qiang jia	308
 强健	qiang jian	195
-强奸	qiang jian	1729
+强奸	qiang jian	331149
 墙角	qiang jiao	465
 抢劫	qiang jie	1293
 强劲	qiang jin	627
@@ -44576,7 +44576,7 @@ sort: by_weight
 失窃	shi qie	114
 时请	shi qing	121
 实情	shi qing	283
-事情	shi qing	1182393
+事情	shi qing	1182671
 失球	shi qiu	136
 时区	shi qu	1181816
 拾取	shi qu	199
