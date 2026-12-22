@@ -16,8 +16,8 @@ sort: by_weight
 
 
 
-
-重新开	cong xin kai	1
+快捷菜单	kuai jie cai dan	1
+重新开	cong xin kai	2
 中心点	zong xin dian	976386
 无障碍设置	wu zhang ai se zhi	2
 无障碍	wu zhang ai	299
@@ -1036,7 +1036,7 @@ sort: by_weight
 智能门锁	zi neng men suo	1
 设置页面	se zhi ye mian	1
 设置页	se zhi ye	1
-小部件	xiao bu jian	81
+小部件	xiao bu jian	82
 就可以	jiu ke yi	558876
 从新到旧	cong xing dao jiu	1
 从旧到新	cong jiu dao xin	213
@@ -1100,7 +1100,7 @@ sort: by_weight
 每分钟	mei feng zong	325978
 不可以	bu ke yi	373
 系统托盘	xi tong tuo pan	23
-是怎么实现的	shi zheng mo shi xian de	13
+是怎么实现的	shi zheng mo shi xian de	14
 捏放	nie fang	6306
 双指捏放	suang zhi nie fang	2
 双指	suang zhi	1182261
@@ -4262,7 +4262,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4830974
+的	de	4830977
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -6633,7 +6633,7 @@ sort: by_weight
 梁	liang	4148
 亮	liang	1500279
 量	liang	1500767
-两	liang	1500908
+两	liang	1500911
 犣	lie	0
 鮤	lie	0
 擸	lie	0
@@ -6663,7 +6663,7 @@ sort: by_weight
 裂	lie	768
 烈	lie	1000
 咧	lie	3501
-列	lie	1500909
+列	lie	1500912
 甐	lin	0
 焛	lin	0
 碄	lin	0
@@ -18934,7 +18934,7 @@ sort: by_weight
 百万	bai wan	1647
 百位	bai wei	109
 斑斑	ban ban	494
-版本	ban ben	591347
+版本	ban ben	591348
 半杯	ban bei	105
 半边	ban bian	236
 斑驳	ban bo	188
@@ -20518,7 +20518,7 @@ sort: by_weight
 不时	bu shi	1037
 不适	bu shi	1265
 布什	bu shi	1906
-不是	bu shi	591319
+不是	bu shi	591320
 不守	bu shou	116
 不收	bu shou	567
 不受	bu shou	590716
@@ -20685,7 +20685,7 @@ sort: by_weight
 派驻	pai zhu	236
 排查	pai cha	569
 排场	pai chang	113
-排成	pai cheng	2971
+排成	pai cheng	2972
 拍成	pai cheng	2969
 排斥	pai chi	945
 拍出	pai chu	445
@@ -23564,7 +23564,7 @@ sort: by_weight
 附有	fu you	206
 负有	fu you	390
 富有	fu you	2645
-复用	fu yong	222
+复用	fu yong	69719
 服用	fu yong	1934
 负于	fu yu	156
 富余	fu yu	286
@@ -24977,7 +24977,7 @@ sort: by_weight
 电极	dian ji	413
 惦记	dian ji	607
 电机	dian ji	1202
-点击	dian ji	4830568
+点击	dian ji	4830569
 店家	dian jia	317
 电价	dian jia	4829997
 电教	dian jiao	110
@@ -26043,7 +26043,7 @@ sort: by_weight
 坦承	tan cheng	176
 坦诚	tan cheng	524
 贪吃	tan chi	137
-弹出	tan chu	344072
+弹出	tan chu	344079
 坦率	tan shuai	296
 摊上	tan shang	129
 探视	tan shi	136
@@ -30597,7 +30597,7 @@ sort: by_weight
 更能	geng neng	1081
 更令	geng ling	154
 更广	geng guang	200
-更改	geng gai	246226
+更改	geng gai	246227
 更高	geng gao	246170
 更贵	geng gui	152
 更快	geng kuai	7452
@@ -30893,7 +30893,7 @@ sort: by_weight
 工人	gong ren	4247
 攻入	gong ru	203
 公仔	gong zai	203
-公子	gong zi	246305
+公子	gong zi	246308
 工资	gong zi	13671
 工作	gong zuo	246246
 共存	gong cun	352
@@ -31934,7 +31934,7 @@ sort: by_weight
 可依	ke yi	135
 可疑	ke yi	798
 刻意	ke yi	1693
-可以	ke yi	304819
+可以	ke yi	304820
 刻有	ke you	128
 可由	ke you	272
 可有	ke you	304390
@@ -37400,7 +37400,7 @@ sort: by_weight
 蜻蜓	qing ting	315
 倾听	qing ting	815
 青铜	qing tong	401
-请你	qing ni	331156
+请你	qing ni	331157
 青年	qing nian	5276
 青鸟	qing niao	225
 请您	qing nin	4652
@@ -38548,7 +38548,7 @@ sort: by_weight
 陷入	xian ru	2883
 闲杂	xian za	246965
 先在	xian zai	442
-现在	xian zai	247002
+现在	xian zai	247004
 仙子	xian zi	712
 先走	xian zou	246608
 先祖	xian zu	136
@@ -40481,7 +40481,7 @@ sort: by_weight
 这两	zhe liang	1408
 遮盖	zhe gai	975375
 这歌	zhe ge	288
-这个	zhe ge	976449
+这个	zhe ge	976451
 这跟	zhe gen	232
 这根	zhe gen	246
 这更	zhe geng	107
@@ -41140,7 +41140,7 @@ sort: by_weight
 之气	zhi qi	517
 致歉	zhi qian	158
 值钱	zhi qian	1371
-之前	zhi qian	975248
+之前	zhi qian	975249
 至强	zhi qiang	118
 志强	zhi qiang	203
 执勤	zhi qin	244
@@ -45527,7 +45527,7 @@ sort: by_weight
 燃油	ran you	742
 然而	ran er	5807
 让步	rang bu	499
-让它	rang ta	1500274
+让它	rang ta	1500275
 让她	rang ta	1500231
 让他	rang ta	1500233
 让你	rang ni	11172
@@ -49587,7 +49587,7 @@ sort: by_weight
 一亮	yi liang	470
 一两	yi liang	663
 一辆	yi liang	3257
-一列	yi lie	614876
+一列	yi lie	614877
 衣领	yi ling	176
 一溜	yi liu	106
 遗留	yi liu	607
@@ -50499,7 +50499,7 @@ sort: by_weight
 有家	you jia	302
 油价	you jia	1203
 又见	you jian	566
-右键	you jian	614281
+右键	you jian	614282
 邮件	you jian	614245
 幼教	you jiao	108
 又叫	you jiao	370
@@ -59835,7 +59835,7 @@ sort: by_weight
 未知数	wei zhi shu	213
 胃肠道	wei chang dao	208
 未成年	wei cheng nian	1276
-为什么	wei shen me	1193461
+为什么	wei shen me	1193462
 卫生部	wei sheng bu	806
 卫生间	wei sheng jian	1359
 卫生巾	wei sheng jin	263
