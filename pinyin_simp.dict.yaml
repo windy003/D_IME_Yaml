@@ -17,8 +17,8 @@ sort: by_weight
 
 
 
-
-自由划线	zhi you hua xian	1
+改一下	gai yi xia	1
+自由划线	zhi you hua xian	2
 缩写吗	suo xie ma	1
 快捷菜单	kuai jie cai dan	1
 重新开	cong xin kai	2
@@ -157,7 +157,7 @@ sort: by_weight
 什么技术	sheng mo ji shu	1
 归零	gui lin	246367
 正常的	zheng chang de	277
-添加一个	tian jia yi ge	5
+添加一个	tian jia yi ge	6
 所有的	suo you de	323
 完整的	wan zheng de	2
 生成的	sheng cheng de	223
@@ -1098,7 +1098,7 @@ sort: by_weight
 有结果吗	you jie guo ma	1
 没用了	mei yong le	1
 疲怠	pi dai	1
-弹窗	tan chuang	21027
+弹窗	tan chuang	344080
 点击按钮	dian ji an niu	2
 可点击	ke dian ji	1
 每分钟	mei feng zong	325978
@@ -1681,7 +1681,7 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591383
+把	ba	591385
 吧	ba	591382
 竡	bai	0
 拝	bai	2
@@ -4266,7 +4266,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4830977
+的	de	4830981
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -7290,7 +7290,7 @@ sort: by_weight
 钙	gai	1165
 盖	gai	4231
 改	gai	246390
-该	gai	246391
+该	gai	246392
 漧	gan	0
 灨	gan	0
 盰	gan	0
@@ -8241,7 +8241,7 @@ sort: by_weight
 滑	hua	665600
 划	hua	1591
 华	hua	665019
-画	hua	665565
+画	hua	665606
 化	hua	665389
 花	hua	665571
 话	hua	665599
@@ -10154,7 +10154,7 @@ sort: by_weight
 旧	jiu	558613
 久	jiu	558861
 酒	jiu	558433
-就	jiu	558939
+就	jiu	558940
 鵴	ju	0
 鋦	ju	0
 郹	ju	0
@@ -20024,7 +20024,7 @@ sort: by_weight
 并举	bing ju	296
 摒弃	bing qi	300
 兵器	bing qi	536
-并且	bing qie	17850
+并且	bing qie	17851
 并请	bing qing	144
 病情	bing qing	1621
 冰雪	bing xue	750
@@ -20573,7 +20573,7 @@ sort: by_weight
 不厌	bu yan	126
 不严	bu yan	182
 不言	bu yan	322
-不要	bu yao	591275
+不要	bu yao	591277
 不也	bu ye	241
 布艺	bu yi	138
 不以	bu yi	179
@@ -21862,7 +21862,7 @@ sort: by_weight
 美声	mei sheng	123
 美式	mei shi	316
 美食	mei shi	2482
-没事	mei shi	326175
+没事	mei shi	326176
 美术	mei shu	1351
 没说	mei shuo	2255
 没睡	mei shui	462
@@ -22212,7 +22212,7 @@ sort: by_weight
 明朝	ming chao	781
 名车	ming che	179
 名城	ming cheng	202
-名称	ming cheng	326004
+名称	ming cheng	326006
 名山	ming shan	195
 名胜	ming sheng	160
 名声	ming sheng	1067
@@ -22323,7 +22323,7 @@ sort: by_weight
 魔神	mo shen	184
 陌生	mo sheng	3302
 漠视	mo shi	324
-模式	mo shi	326174
+模式	mo shi	326177
 没收	mo shou	787
 魔兽	mo shou	3768
 莫属	mo shu	212
@@ -24981,7 +24981,7 @@ sort: by_weight
 电极	dian ji	413
 惦记	dian ji	607
 电机	dian ji	1202
-点击	dian ji	4830569
+点击	dian ji	4830570
 店家	dian jia	317
 电价	dian jia	4829997
 电教	dian jiao	110
@@ -30092,7 +30092,7 @@ sort: by_weight
 改用	gai yong	499
 改完	gai wan	33675
 该文	gai wen	206
-改为	gai wei	246382
+改为	gai wei	246383
 该案	gai an	321
 干杯	gan bei	124
 肝病	gan bing	238
@@ -32267,7 +32267,7 @@ sort: by_weight
 化学	hua xue	665381
 华西	hua xi	246
 华夏	hua xia	1714
-划线	hua xian	665391
+划线	hua xian	665394
 化纤	hua xian	324
 花销	hua xiao	207
 画像	hua xiang	346
@@ -37281,7 +37281,7 @@ sort: by_weight
 切割	qie ge	20473
 切开	qie kai	330897
 切口	qie kou	220
-切换	qie huan	331144
+切换	qie huan	331145
 切合	qie he	236
 切记	qie ji	403
 切忌	qie ji	412
@@ -37404,7 +37404,7 @@ sort: by_weight
 蜻蜓	qing ting	315
 倾听	qing ting	815
 青铜	qing tong	401
-请你	qing ni	331157
+请你	qing ni	331158
 青年	qing nian	5276
 青鸟	qing niao	225
 请您	qing nin	4652
@@ -37832,7 +37832,7 @@ sort: by_weight
 选取	xuan qu	943
 宣萱	xuan xuan	131
 喧嚣	xuan xiao	551
-选项	xuan xiang	246866
+选项	xuan xiang	246869
 宣泄	xuan xie	417
 选型	xuan xing	340
 选修	xuan xiu	353
@@ -38552,7 +38552,7 @@ sort: by_weight
 陷入	xian ru	2883
 闲杂	xian za	246965
 先在	xian zai	442
-现在	xian zai	247004
+现在	xian zai	247005
 仙子	xian zi	712
 先走	xian zou	246608
 先祖	xian zu	136
@@ -39446,7 +39446,7 @@ sort: by_weight
 心血	xin xue	699
 心系	xin xi	190
 欣喜	xin xi	708
-信息	xin xi	246867
+信息	xin xi	246868
 心下	xin xia	167
 心弦	xin xian	123
 新鲜	xin xian	3759
@@ -39612,7 +39612,7 @@ sort: by_weight
 星宿	xing xiu	136
 兴许	xing xu	175
 性状	xing zhuang	242
-形状	xing zhuang	246993
+形状	xing zhuang	247006
 姓张	xing zhang	108
 醒着	xing zhe	108
 行者	xing zhe	313
@@ -39983,7 +39983,7 @@ sort: by_weight
 装得	zhuang de	974875
 装点	zhuang dian	179
 装订	zhuang ding	251
-状态	zhuang tai	976188
+状态	zhuang tai	976210
 撞了	zhuang le	269
 壮丽	zhuang li	252
 壮烈	zhuang lie	170
@@ -41026,8 +41026,8 @@ sort: by_weight
 指南	zhi nan	1621
 稚嫩	zhi nen	356
 职能	zhi neng	2175
-智能	zhi neng	976359
-只能	zhi neng	976308
+智能	zhi neng	976422
+只能	zhi neng	976424
 之内	zhi nei	2526
 执拗	zhi niu	138
 支农	zhi nong	242
@@ -41129,7 +41129,7 @@ sort: by_weight
 执教	zhi jiao	479
 指教	zhi jiao	876
 肢解	zhi jie	130
-直接	zhi jie	976383
+直接	zhi jie	976385
 纸巾	zhi jin	375
 至今	zhi jin	5728
 致敬	zhi jing	604
@@ -41143,7 +41143,7 @@ sort: by_weight
 志气	zhi qi	378
 之气	zhi qi	517
 致歉	zhi qian	158
-值钱	zhi qian	1371
+值钱	zhi qian	975250
 之前	zhi qian	975249
 至强	zhi qiang	118
 志强	zhi qiang	203
@@ -41166,7 +41166,7 @@ sort: by_weight
 只限	zhi xian	126
 支线	zhi xian	314
 之嫌	zhi xian	356
-直线	zhi xian	975902
+直线	zhi xian	975912
 职校	zhi xiao	109
 滞销	zhi xiao	120
 知晓	zhi xiao	566
@@ -45759,7 +45759,7 @@ sort: by_weight
 人意	ren yi	200
 仁义	ren yi	206
 任一	ren yi	1500545
-任意	ren yi	1500746
+任意	ren yi	1500802
 人影	ren ying	455
 人有	ren you	330
 任由	ren you	425
@@ -46515,7 +46515,7 @@ sort: by_weight
 自觉	zi jue	2735
 子集	zi ji	112
 字迹	zi ji	251
-自己	zi ji	976197
+自己	zi ji	976384
 自驾	zi jia	260
 自家	zi jia	1157
 自荐	zi jian	156
@@ -46614,7 +46614,7 @@ sort: by_weight
 自营	zi ying	279
 自幼	zi you	259
 自有	zi you	1055
-自由	zi you	11801
+自由	zi you	976399
 自用	zi yong	322
 紫外	zi wai	128
 子网	zi wang	204
@@ -48382,7 +48382,7 @@ sort: by_weight
 院内	yuan nei	326
 怨念	yuan nian	245
 元年	yuan nian	309
-原来	yuan lai	614872
+原来	yuan lai	614878
 元老	yuan lao	353
 圆了	yuan le	147
 院里	yuan li	381
@@ -52411,7 +52411,7 @@ sort: by_weight
 安南	an nan	263
 安妮	an ni	385
 安宁	an ning	647
-按钮	an niu	84134
+按钮	an niu	84138
 安乐	an le	205
 按理	an li	142
 安利	an li	849
