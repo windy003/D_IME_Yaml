@@ -21,7 +21,9 @@ sort: by_weight
 
 
 
-都不会	dou bu hui	1
+
+控制按钮	kong zhi an niu	1
+都不会	dou bu hui	108
 两段代码	liang duan dai ma	2
 必须用	bi xu yong	591229
 建一个	jian yi ge	178
@@ -39,7 +41,7 @@ sort: by_weight
 如果是	ru guo shi	334
 界面的	jie mian de	240
 项目中的	xiang mu zong de	2
-播放时	bo fang shi	6
+播放时	bo fang shi	7
 爱上你	ai shang ni	743
 过保	guo bao	1
 是一样的吗	shi yi yang de ma	1
@@ -1488,7 +1490,7 @@ sort: by_weight
 传进来	cuan jin lai	1
 虚方法	xu fang fa	1
 咖啡云	ka fei yun	304446
-有一个	you yi ge	614851
+有一个	you yi ge	614853
 快速设置磁贴	kuai shu se zhi ci tie	4
 快速设置	kuai shu se zhi	5
 一个月	yi ge yue	614423
@@ -1593,7 +1595,7 @@ sort: by_weight
 返回键	fan hui jian	20
 我说的	wo suo de	1193214
 捞女	lao nv	200
-添加了	tian jia le	219
+添加了	tian jia le	220
 都可以	dou ke yi	4830091
 不就是	bu jiu shi	200
 房颤	fang can	200
@@ -1722,7 +1724,7 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591395
+把	ba	591399
 吧	ba	591396
 竡	bai	0
 拝	bai	2
@@ -4307,7 +4309,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4831027
+的	de	4831030
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -4471,7 +4473,7 @@ sort: by_weight
 殿	dian	1153
 电	dian	4830490
 店	dian	4828528
-点	dian	4830871
+点	dian	4831028
 窵	diao	0
 奝	diao	0
 簓	diao	0
@@ -15524,7 +15526,7 @@ sort: by_weight
 踩	cai	3453
 猜	cai	3859
 菜	cai	127166
-才	cai	127221
+才	cai	127227
 嬠	can	0
 黲	can	0
 澯	can	1
@@ -17625,7 +17627,7 @@ sort: by_weight
 拥	yong	801
 勇	yong	1939
 永	yong	2712
-用	yong	614924
+用	yong	614927
 稶	yu	0
 軉	yu	0
 礖	yu	0
@@ -20065,7 +20067,7 @@ sort: by_weight
 并举	bing ju	296
 摒弃	bing qi	300
 兵器	bing qi	536
-并且	bing qie	17852
+并且	bing qie	17853
 并请	bing qing	144
 病情	bing qing	1621
 冰雪	bing xue	750
@@ -21196,7 +21198,7 @@ sort: by_weight
 平米	ping mi	1323
 平面	ping mian	58949
 平民	ping min	1150
-屏幕	ping mu	59015
+屏幕	ping mu	59016
 平反	ping fan	215
 平凡	ping fan	1813
 平房	ping fang	311
@@ -25022,7 +25024,7 @@ sort: by_weight
 电极	dian ji	413
 惦记	dian ji	607
 电机	dian ji	1202
-点击	dian ji	4830574
+点击	dian ji	4830576
 店家	dian jia	317
 电价	dian jia	4829997
 电教	dian jiao	110
@@ -25150,7 +25152,7 @@ sort: by_weight
 碟子	die zi	362
 蝶衣	die yi	114
 蝶舞	die wu	132
-顶部	ding bu	4830471
+顶部	ding bu	4830473
 订票	ding piao	686
 订房	ding fang	168
 顶风	ding feng	107
@@ -32110,7 +32112,7 @@ sort: by_weight
 空战	kong zhan	168
 空着	kong zhe	317
 空置	kong zhi	179
-控制	kong zhi	304722
+控制	kong zhi	304725
 空中	kong zhong	2373
 空手	kong shou	205
 空子	kong zi	171
@@ -33579,7 +33581,7 @@ sort: by_weight
 洪灾	hong zai	144
 红枣	hong zao	310
 红字	hong zi	239
-红色	hong se	665520
+红色	hong se	665524
 宏远	hong yuan	135
 红云	hong yun	110
 红晕	hong yun	129
@@ -35531,7 +35533,7 @@ sort: by_weight
 解密	jie mi	614
 洁面	jie mian	225
 截面	jie mian	261
-界面	jie mian	558867
+界面	jie mian	558868
 芥末	jie mo	154
 揭幕	jie mu	224
 节目	jie mu	8960
@@ -36534,7 +36536,7 @@ sort: by_weight
 全盘	quan pan	423
 全片	quan pian	119
 全凭	quan ping	2221
-全屏	quan ping	330904
+全屏	quan ping	330905
 全貌	quan mao	147
 全美	quan mei	407
 全棉	quan mian	116
@@ -38581,7 +38583,7 @@ sort: by_weight
 县市	xian shi	380
 先是	xian shi	1348
 现实	xian shi	12054
-显示	xian shi	247022
+显示	xian shi	247024
 娴熟	xian shu	269
 先说	xian shuo	622
 显然	xian ran	5436
@@ -43126,7 +43128,7 @@ sort: by_weight
 处方	chu fang	487
 厨房	chu fang	127031
 处分	chu fen	757
-除非	chu fei	127086
+除非	chu fei	127087
 触到	chu dao	123
 初到	chu dao	150
 出道	chu dao	598
@@ -43151,7 +43153,7 @@ sort: by_weight
 处男	chu nan	587
 初年	chu nian	138
 初来	chu lai	121
-出来	chu lai	127159
+出来	chu lai	127164
 出栏	chu lan	120
 出了	chu le	59131
 除了	chu le	127160
@@ -44723,7 +44725,7 @@ sort: by_weight
 十种	shi zhong	369
 适中	shi zhong	471
 时钟	shi zhong	788
-始终	shi zhong	1182267
+始终	shi zhong	1182656
 事主	shi zhu	118
 失主	shi zhu	126
 是猪	shi zhu	136
@@ -45075,7 +45077,7 @@ sort: by_weight
 收治	shou zhi	130
 受制	shou zhi	214
 收支	shou zhi	397
-手指	shou zhi	1182287
+手指	shou zhi	1182655
 受众	shou zhong	799
 手中	shou zhong	4560
 守住	shou zhu	381
@@ -49721,7 +49723,7 @@ sort: by_weight
 一记	yi ji	495
 一集	yi ji	587
 一级	yi ji	614265
-以及	yi ji	614277
+以及	yi ji	614283
 议价	yi jia	141
 衣架	yi jia	185
 溢价	yi jia	454
@@ -50773,7 +50775,7 @@ sort: by_weight
 永和	yong he	127
 永恒	yong heng	1806
 拥护	yong hu	582
-用户	yong hu	614832
+用户	yong hu	614894
 拥挤	yong ji	614248
 用脚	yong jiao	197
 涌进	yong jin	115
@@ -56466,7 +56468,7 @@ sort: by_weight
 紧迫性	jin po xing	145
 金马奖	jin ma jiang	176
 仅代表	jin dai biao	1338
-进度条	jin du tiao	392
+进度条	jin du tiao	394
 仅提供	jin ti gong	840
 近年来	jin nian lai	2974
 今年初	jin nian chu	205
