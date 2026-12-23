@@ -16,10 +16,9 @@ sort: by_weight
 
 
 
-
-
-
-是什么语言	shi sheng mo yu yan	1
+出来吗	chu lai ma	1
+开发出来吗	kai fa chu lai ma	1
+是什么语言	shi sheng mo yu yan	1182714
 明白你的	min bai ni de	326251
 自带方法	zhi dai fang fa	1
 网络流	wang luo liu	162
@@ -80,7 +79,7 @@ sort: by_weight
 俄陀聂	e tuo nie	162055
 便雅悯	bian ya min	591370
 基比亚	ji bi ya	1
-一个人	yi ge ren	614888
+一个人	yi ge ren	614921
 精字	jin zhi	1
 对应的	dui yin de	820
 也做了	ye zuo le	548
@@ -720,7 +719,7 @@ sort: by_weight
 幂函数	mi han shu	325982
 算子	suan zi	1
 编程工具	bian cheng gong ju	591078
-开发的	kai fa de	304772
+开发的	kai fa de	304823
 五小虎	wu xiao hu	1
 四小龙	shi xiao rong	1
 一个点	yi ge dian	614541
@@ -1654,7 +1653,7 @@ sort: by_weight
 软删除	ruan san chu	136
 删了	san le	1371硬删除	yin san chua	100
 这里的	zhe li de	976267
-是什么意思	shi sheng mo yi si	1182696
+是什么意思	shi sheng mo yi si	1182713
 加了	jia le	558869
 树状结构	shu zhuang jie gou	100
 时间戳	shi jian cuo	798
@@ -14744,7 +14743,7 @@ sort: by_weight
 税	shui	2652
 睡	shui	1181802
 水	shui	27608
-谁	shui	1182167
+谁	shui	1182716
 礝	ruan	0
 燸	ruan	0
 蝡	ruan	0
@@ -17556,7 +17555,7 @@ sort: by_weight
 友	you	4041
 游	you	5120
 油	you	5961
-由	you	614877
+由	you	614920
 又	you	614915
 有	you	614918
 鯒	yong	0
@@ -25873,7 +25872,7 @@ sort: by_weight
 踏实	ta shi	1119
 她是	ta shi	2244
 它是	ta shi	3364
-他是	ta shi	344096
+他是	ta shi	344160
 她说	ta shuo	2955
 他说	ta shuo	5902
 他人	ta ren	4242
@@ -31520,7 +31519,7 @@ sort: by_weight
 开明	kai ming	277
 楷模	kai mo	270
 开幕	kai mu	1609
-开发	kai fa	304686
+开发	kai fa	304824
 开饭	kai fan	208
 开房	kai fang	427
 开放	kai fang	7133
@@ -47143,7 +47142,7 @@ sort: by_weight
 裁缝	cai feng	591
 财富	cai fu	4675
 财大	cai da	187
-菜单	cai dan	127220
+菜单	cai dan	127226
 踩到	cai dao	191
 才到	cai dao	264
 猜到	cai dao	476
@@ -50634,7 +50633,7 @@ sort: by_weight
 有水	you shui	207
 油水	you shui	234
 游说	you shui	273
-有谁	you shui	811
+有谁	you shui	614919
 悠然	you ran	370
 又让	you rang	227
 游人	you ren	602
@@ -51228,7 +51227,7 @@ sort: by_weight
 挽救	wan jiu	691
 婉拒	wan ju	116
 玩具	wan ju	2388
-完全	wan quan	1193311
+完全	wan quan	1193537
 玩起	wan qi	160
 晚期	wan qi	588
 万千	wan qian	417
@@ -64845,7 +64844,7 @@ sort: by_weight
 什么叫做	shen me jiao zuo	216
 什么情况	shen me qing kuang	1182193
 什么程度	shen me cheng du	259
-什么时候	shen me shi hou	1182460
+什么时候	shen me shi hou	1182715
 什么时间	shen me shi jian	273
 什么事情	shen me shi qing	1123
 什么作用	shen me zuo yong	140
