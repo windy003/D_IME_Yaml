@@ -17,11 +17,14 @@ sort: by_weight
 
 
 
-如果是	ru guo shi	1
+
+扩散半径	kuo san ban jin	1
+模糊半径	mo hu ban jin	1
+如果是	ru guo shi	334
 界面的	jie mian de	240
 项目中的	xiang mu zong de	2
 播放时	bo fang shi	6
-爱上你	ai shang ni	1
+爱上你	ai shang ni	743
 过保	guo bao	1
 是一样的吗	shi yi yang de ma	1
 不错了	bu cuo le	4
@@ -49,7 +52,7 @@ sort: by_weight
 无障碍	wu zhang ai	299
 安装到	an zuang dao	13
 新建文件夹	xin jian wen jian jia	2
-上面时	shang mian shi	1181339
+上面时	shang mian shi	1181340
 重新部署	cong xin bu shu	2
 电脑上面	dian nao shang mian	2
 手机上面	shou ji shang mian	1
@@ -240,7 +243,7 @@ sort: by_weight
 录音文件	lu yin wen jian	3
 充电状态	cong dian zuang tai	3
 充电中	cong dian zong	253
-这个项目中的	zhe ge xiang mu zong de	2
+这个项目中的	zhe ge xiang mu zong de	3
 伊斯兰堡	yi si lan bao	1
 我没有	wo mei you	1
 聊天数据	liao tian shu ju	2
@@ -1066,7 +1069,7 @@ sort: by_weight
 就可以	jiu ke yi	558877
 从新到旧	cong xing dao jiu	1
 从旧到新	cong jiu dao xin	213
-悬停	xuan tin	246591
+悬停	xuan tin	246953
 基带	ji dai	1
 待做	dai zuo	4830267
 同意下	tong yi xia	343971
@@ -1126,7 +1129,7 @@ sort: by_weight
 每分钟	mei feng zong	325978
 不可以	bu ke yi	373
 系统托盘	xi tong tuo pan	23
-是怎么实现的	shi zheng mo shi xian de	15
+是怎么实现的	shi zheng mo shi xian de	16
 捏放	nie fang	6306
 双指捏放	suang zhi nie fang	2
 双指	suang zhi	1182261
@@ -1424,7 +1427,7 @@ sort: by_weight
 发红包	fa hong bao	1
 华隆南城公寓	hua rong nan cheng gong yu	1
 操作吧	cao zuo ba	1111
-快速拨号	kuai shu bo hao	16
+快速拨号	kuai shu bo hao	17
 烤肠	kao chang	1
 响应式	xiang yin shi	1
 这里说的	zhe li suo de	976252
@@ -1469,7 +1472,7 @@ sort: by_weight
 传进来	cuan jin lai	1
 虚方法	xu fang fa	1
 咖啡云	ka fei yun	304446
-有一个	you yi ge	614849
+有一个	you yi ge	614850
 快速设置磁贴	kuai shu se zhi ci tie	4
 快速设置	kuai shu se zhi	5
 一个月	yi ge yue	614423
@@ -1632,7 +1635,7 @@ sort: by_weight
 有什么区别	you sheng mo qu bie	614743
 哈希表	ha xi biao	297
 哈希	ha xi	100
-上面说的	shang mian shuo de	1182674
+上面说的	shang mian shuo de	1182675
 你能举一个例子吗	ni neng ju yi ge li zhi ma	201
 可以删除吗	ke yi san chu ma	101
 选择范围	xuan zhe fan wei	200
@@ -1703,8 +1706,8 @@ sort: by_weight
 巴	ba	3193
 爸	ba	3625
 八	ba	6677
-把	ba	591393
-吧	ba	591392
+把	ba	591395
+吧	ba	591396
 竡	bai	0
 拝	bai	2
 擘	bai	3
@@ -1859,7 +1862,7 @@ sort: by_weight
 苯	ben	639
 奔	ben	1469
 笨	ben	5349
-本	ben	591350
+本	ben	591394
 閍	beng	0
 嵭	beng	0
 塴	beng	0
@@ -4279,7 +4282,7 @@ sort: by_weight
 刀	dao	4829122
 倒	dao	4828443
 道	dao	4828646
-到	dao	4831007
+到	dao	4831010
 淂	de	23
 悳	de	27
 徳	de	41
@@ -4288,7 +4291,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4831008
+的	de	4831014
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -5528,7 +5531,7 @@ sort: by_weight
 衄	nv	16
 籹	nv	19
 钕	nv	54
-女	nv	1500840
+女	nv	1500924
 豽	na	0
 軜	na	1
 貀	na	1
@@ -10176,7 +10179,7 @@ sort: by_weight
 旧	jiu	558613
 久	jiu	558861
 酒	jiu	558433
-就	jiu	558941
+就	jiu	558942
 鵴	ju	0
 鋦	ju	0
 郹	ju	0
@@ -15059,7 +15062,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976333
 再	zai	976349
-在	zai	976455
+在	zai	976463
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -15173,7 +15176,7 @@ sort: by_weight
 择	ze	552
 责	ze	613
 泽	ze	2235
-则	ze	975401
+则	ze	976462
 囎	zen	1
 譛	zen	1
 譖	zen	1
@@ -19344,7 +19347,7 @@ sort: by_weight
 奔赴	ben fu	338
 笨蛋	ben dan	1674
 笨的	ben de	127
-本地	ben di	591326
+本地	ben di	591327
 本店	ben dian	421
 奔腾	ben teng	682
 本题	ben ti	105
@@ -21169,7 +21172,7 @@ sort: by_weight
 平板	ping ban	473
 屏保	ping bao	294
 评比	ping bi	590
-屏蔽	ping bi	58934
+屏蔽	ping bi	58940
 评标	ping biao	275
 评判	ping pan	668
 乒乓	ping pang	355
@@ -22713,7 +22716,7 @@ sort: by_weight
 饭后	fan hou	571
 翻红	fan hong	123
 反悔	fan hui	268
-返回	fan hui	69803
+返回	fan hui	69811
 反击	fan ji	1258
 凡间	fan jian	142
 犯贱	fan jian	305
@@ -22824,7 +22827,7 @@ sort: by_weight
 放飞	fang fei	314
 防腐	fang fu	281
 仿佛	fang fu	4920
-放大	fang da	69776
+放大	fang da	69778
 放贷	fang dai	177
 房贷	fang dai	69590
 放荡	fang dang	230
@@ -24519,7 +24522,7 @@ sort: by_weight
 刀郎	dao lang	161
 到老	dao lao	207
 倒了	dao le	660
-到了	dao le	4828434
+到了	dao le	4830783
 倒立	dao li	141
 道理	dao li	4828783
 盗链	dao lian	127
@@ -25131,7 +25134,7 @@ sort: by_weight
 碟子	die zi	362
 蝶衣	die yi	114
 蝶舞	die wu	132
-顶部	ding bu	4830470
+顶部	ding bu	4830471
 订票	ding piao	686
 订房	ding fang	168
 顶风	ding feng	107
@@ -27308,7 +27311,7 @@ sort: by_weight
 拿来	na lai	1500403
 纳兰	na lan	263
 那里	na li	1500794
-哪里	na li	1500884
+哪里	na li	1500896
 那两	na liang	134
 那辆	na liang	305
 那该	na gai	108
@@ -28326,7 +28329,7 @@ sort: by_weight
 篮子	lan zi	290
 懒散	lan san	336
 蓝色	lan se	1500798
-蓝牙	lan ya	1500803
+蓝牙	lan ya	1500804
 滥用	lan yong	694
 篮网	lan wang	114
 栏位	lan wei	108
@@ -28410,7 +28413,7 @@ sort: by_weight
 老哥	lao ge	453
 老歌	lao ge	493
 劳工	lao gong	496
-老公	lao gong	14280
+老公	lao gong	1500905
 牢固	lao gu	529
 老郭	lao guo	151
 老鬼	lao gui	150
@@ -30919,7 +30922,7 @@ sort: by_weight
 工人	gong ren	4247
 攻入	gong ru	203
 公仔	gong zai	203
-公子	gong zi	246308
+公子	gong zi	246309
 工资	gong zi	13671
 工作	gong zuo	246246
 共存	gong cun	352
@@ -38562,7 +38565,7 @@ sort: by_weight
 县市	xian shi	380
 先是	xian shi	1348
 现实	xian shi	12054
-显示	xian shi	247021
+显示	xian shi	247022
 娴熟	xian shu	269
 先说	xian shuo	622
 显然	xian ran	5436
@@ -43613,7 +43616,7 @@ sort: by_weight
 善恶	shan e	335
 伤疤	shang ba	386
 上百	shang bai	509
-上班	shang ban	21869
+上班	shang ban	1182557
 上榜	shang bang	457
 商报	shang bao	223
 上报	shang bao	1901
@@ -45145,7 +45148,7 @@ sort: by_weight
 书包	shu bao	632
 书本	shu ben	671
 数倍	shu bei	191
-鼠标	shu biao	1182552
+鼠标	shu biao	1182556
 树皮	shu pi	160
 薯片	shu pian	207
 述评	shu ping	122
@@ -45308,7 +45311,7 @@ sort: by_weight
 书屋	shu wu	172
 数额	shu e	1066
 说罢	shuo ba	114
-说吧	shuo ba	1181382
+说吧	shuo ba	1182558
 说不	shuo bu	569
 说明	shuo ming	1181272
 说法	shuo fa	33038
@@ -49532,7 +49535,7 @@ sort: by_weight
 异动	yi dong	240
 一动	yi dong	438
 一栋	yi dong	523
-移动	yi dong	614780
+移动	yi dong	614781
 一睹	yi du	194
 一度	yi du	2433
 亿多	yi duo	189
@@ -52411,7 +52414,7 @@ sort: by_weight
 岸边	an bian	466
 安排	an pai	17390
 俺们	an men	1368
-按摩	an mo	84042
+按摩	an mo	84043
 暗牧	an mu	387
 案发	an fa	354
 暗访	an fang	220
@@ -52433,7 +52436,7 @@ sort: by_weight
 安南	an nan	263
 安妮	an ni	385
 安宁	an ning	647
-按钮	an niu	84139
+按钮	an niu	84140
 安乐	an le	205
 按理	an li	142
 安利	an li	849
@@ -52455,7 +52458,7 @@ sort: by_weight
 安家	an jia	309
 安监	an jian	204
 安检	an jian	268
-按键	an jian	5103
+按键	an jian	5104
 案件	an jian	5101
 按揭	an jie	634
 安静	an jing	3689
@@ -53082,7 +53085,7 @@ sort: by_weight
 病原体	bing yuan ti	142
 伯明翰	bo ming han	113
 播放机	bo fang ji	123
-播放器	bo fang qi	2043
+播放器	bo fang qi	2045
 柏拉图	bo la tu	280
 博览会	bo lan hui	879
 玻璃杯	bo li bei	147
@@ -56447,7 +56450,7 @@ sort: by_weight
 紧迫性	jin po xing	145
 金马奖	jin ma jiang	176
 仅代表	jin dai biao	1338
-进度条	jin du tiao	391
+进度条	jin du tiao	392
 仅提供	jin ti gong	840
 近年来	jin nian lai	2974
 今年初	jin nian chu	205
@@ -59298,7 +59301,7 @@ sort: by_weight
 妖魔化	yao mo hua	132
 要多久	yao duo jiu	117
 摇滚乐	yao gun yue	276
-遥控器	yao kong qi	614135
+遥控器	yao kong qi	614136
 药监局	yao jian ju	198
 邀请函	yao qing han	397
 邀请赛	yao qing sai	412
