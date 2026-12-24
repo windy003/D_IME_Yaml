@@ -15,7 +15,11 @@ sort: by_weight
 
 
 
-正常显示	zheng chang xian shi	1
+
+
+
+文件的	wen jian de	1
+正常显示	zheng chang xian shi	2
 这个目录	zhe ge mu lu	2
 桌面的	zuo mian de	976035
 现在在	xian zai zai	1
@@ -1146,7 +1150,7 @@ sort: by_weight
 可点击	ke dian ji	1
 每分钟	mei feng zong	325978
 不可以	bu ke yi	373
-系统托盘	xi tong tuo pan	23
+系统托盘	xi tong tuo pan	24
 是怎么实现的	shi zheng mo shi xian de	17
 捏放	nie fang	6306
 双指捏放	suang zhi nie fang	2
@@ -1490,7 +1494,7 @@ sort: by_weight
 传进来	cuan jin lai	1
 虚方法	xu fang fa	1
 咖啡云	ka fei yun	304446
-有一个	you yi ge	614853
+有一个	you yi ge	614854
 快速设置磁贴	kuai shu se zhi ci tie	4
 快速设置	kuai shu se zhi	5
 一个月	yi ge yue	614423
@@ -4863,7 +4867,7 @@ sort: by_weight
 塌	ta	503
 踏	ta	815
 塔	ta	3616
-它	ta	344159
+它	ta	344162
 她	ta	344154
 他	ta	344153
 鮐	tai	0
@@ -8741,7 +8745,7 @@ sort: by_weight
 侯	hou	665045
 後	hou	2787
 厚	hou	3079
-后	hou	665617
+后	hou	665619
 宖	hong	0
 篊	hong	0
 焢	hong	0
@@ -9700,7 +9704,7 @@ sort: by_weight
 剑	jian	5532
 件	jian	558703
 建	jian	558643
-间	jian	26271
+间	jian	558946
 见	jian	558773
 鱎	jiao	0
 鵤	jiao	0
@@ -15080,7 +15084,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976333
 再	zai	976349
-在	zai	976475
+在	zai	976476
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -18286,7 +18290,7 @@ sort: by_weight
 握	wo	1081
 窝	wo	2199
 喔	wo	3527
-我	wo	1193530
+我	wo	1193539
 齀	wu	0
 鴮	wu	0
 釫	wu	0
@@ -18420,7 +18424,7 @@ sort: by_weight
 呵	a	337
 吖	a	3034
 阿	a	83831
-啊	a	84171
+啊	a	84174
 餲	ai	0
 溰	ai	0
 鴱	ai	1
@@ -18509,7 +18513,7 @@ sort: by_weight
 案	an	4805
 安	an	84044
 俺	an	16897
-按	an	84172
+按	an	84173
 醠	ang	0
 骯	ang	1
 昻	ang	2
@@ -26997,7 +27001,7 @@ sort: by_weight
 同屋	tong wu	135
 突变	tu bian	415
 图表	tu biao	1383
-图标	tu biao	344098
+图标	tu biao	344099
 土鳖	tu bie	161
 徒步	tu bu	582
 图片	tu pian	344115
@@ -34482,7 +34486,7 @@ sort: by_weight
 几许	ji xu	173
 积蓄	ji xu	787
 急需	ji xu	1260
-继续	ji xu	558930
+继续	ji xu	558931
 基准	ji zhun	634
 挤占	ji zhan	117
 机战	ji zhan	148
@@ -37324,7 +37328,7 @@ sort: by_weight
 切割	qie ge	20473
 切开	qie kai	330897
 切口	qie kou	220
-切换	qie huan	331145
+切换	qie huan	331146
 切合	qie he	236
 切记	qie ji	403
 切忌	qie ji	412
@@ -42408,7 +42412,7 @@ sort: by_weight
 长治	chang zhi	130
 常州	chang zhou	1184
 常住	chang zhu	241
-常驻	chang zhu	127143
+常驻	chang zhu	127147
 长传	chang chuan	155
 长春	chang chun	1896
 长长	chang chang	307
@@ -48704,7 +48708,7 @@ sort: by_weight
 晕眩	yun xuan	122
 云霞	yun xia	147
 云霄	yun xiao	171
-运行	yun xing	614870
+运行	yun xing	614875
 允许	yun xu	614869
 运转	yun zhuan	1266
 云中	yun zhong	245
@@ -49194,7 +49198,7 @@ sort: by_weight
 要强	yao qiang	294
 要请	yao qing	155
 邀请	yao qing	5829
-要求	yao qiu	614745
+要求	yao qiu	614746
 要去	yao qu	5001
 药学	yao xue	184
 要学	yao xue	360
@@ -52490,7 +52494,7 @@ sort: by_weight
 案情	an qing	360
 安溪	an xi	116
 安息	an xi	230
-按下	an xia	83924
+按下	an xia	83925
 岸线	an xian	112
 暗香	an xiang	146
 安详	an xiang	290
@@ -55576,7 +55580,7 @@ sort: by_weight
 快递费	kuai di fei	304723
 会计学	kuai ji xue	108
 会计师	kuai ji shi	418
-快捷键	kuai jie jian	805
+快捷键	kuai jie jian	806
 快节奏	kuai jie zou	160
 快车道	kuai che dao	130
 快餐店	kuai can dian	169
