@@ -18,7 +18,8 @@ sort: by_weight
 
 
 
-快速执行	kuai shu zhi xin	1
+任意键	len yi jian	1
+快速执行	kuai shu zhi xin	148
 成功时	cheng gong shi	248
 第八日	di ba ri	1
 玛土撒拉	ma tu sa la	326256
@@ -669,7 +670,7 @@ sort: by_weight
 不输入	bu shu ru	1222
 是一家	shi yi jia	1182242
 一样吧	yi yang ba	1
-更改这个	gen gai zhe ge	8
+更改这个	gen gai zhe ge	9
 联系你	lian xi ni	1
 我深知	wo sheng zhi	1193536
 你上面说的	ni shang mian suo de	1500678
@@ -1159,7 +1160,7 @@ sort: by_weight
 可点击	ke dian ji	1
 每分钟	mei feng zong	325978
 不可以	bu ke yi	373
-系统托盘	xi tong tuo pan	24
+系统托盘	xi tong tuo pan	25
 是怎么实现的	shi zheng mo shi xian de	17
 捏放	nie fang	6306
 双指捏放	suang zhi nie fang	2
@@ -1609,7 +1610,7 @@ sort: by_weight
 我说的	wo suo de	1193214
 捞女	lao nv	200
 添加了	tian jia le	220
-都可以	dou ke yi	4830091
+都可以	dou ke yi	4830092
 不就是	bu jiu shi	200
 房颤	fang can	200
 微信	wei xin	1193416
@@ -4322,7 +4323,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4831043
+的	de	4831048
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -8754,7 +8755,7 @@ sort: by_weight
 侯	hou	665045
 後	hou	2787
 厚	hou	3079
-后	hou	665619
+后	hou	665622
 宖	hong	0
 篊	hong	0
 焢	hong	0
@@ -9709,7 +9710,7 @@ sort: by_weight
 贱	jian	558675
 减	jian	2548
 兼	jian	3049
-键	jian	558947
+键	jian	558948
 剑	jian	5532
 件	jian	558703
 建	jian	558643
@@ -14630,8 +14631,8 @@ sort: by_weight
 市	shi	1181965
 使	shi	34422
 事	shi	1182279
-时	shi	1182725
-是	shi	1182726
+时	shi	1182734
+是	shi	1182735
 獣	shou	4
 綬	shou	5
 獸	shou	13
@@ -20324,7 +20325,7 @@ sort: by_weight
 不拿	bu na	590908
 不耐	bu nai	107
 不难	bu nan	1768
-不能	bu neng	591306
+不能	bu neng	591314
 不乱	bu luan	267
 不论	bu lun	2479
 步履	bu lv	129
@@ -22268,7 +22269,7 @@ sort: by_weight
 明朝	ming chao	781
 名车	ming che	179
 名城	ming cheng	202
-名称	ming cheng	326006
+名称	ming cheng	326007
 名山	ming shan	195
 名胜	ming sheng	160
 名声	ming sheng	1067
@@ -22602,7 +22603,7 @@ sort: by_weight
 法学	fa xue	675
 法系	fa xi	234
 罚下	fa xia	148
-发现	fa xian	69755
+发现	fa xian	69756
 发笑	fa xiao	174
 发些	fa xie	119
 发泄	fa xie	1674
@@ -27010,7 +27011,7 @@ sort: by_weight
 同屋	tong wu	135
 突变	tu bian	415
 图表	tu biao	1383
-图标	tu biao	344099
+图标	tu biao	344100
 土鳖	tu bie	161
 徒步	tu bu	582
 图片	tu pian	344115
@@ -31041,7 +31042,7 @@ sort: by_weight
 股改	gu gai	1469
 骨干	gu gan	1156
 骨骼	gu ge	512
-谷歌	gu ge	246397
+谷歌	gu ge	246398
 故宫	gu gong	564
 鼓鼓	gu gu	115
 咕咕	gu gu	146
@@ -32469,7 +32470,7 @@ sort: by_weight
 欢心	huan xin	222
 缓刑	huan xing	123
 环形	huan xing	231
-唤醒	huan xing	665393
+唤醒	huan xing	665621
 环状	huan zhuang	105
 换装	huan zhuang	183
 还债	huan zhai	257
@@ -33399,7 +33400,7 @@ sort: by_weight
 黑帮	hei bang	428
 黑豹	hei bao	123
 黑皮	hei pi	140
-黑屏	hei ping	5419
+黑屏	hei ping	5420
 黑马	hei ma	739
 黑猫	hei mao	264
 黑莓	hei mei	496
@@ -37460,7 +37461,7 @@ sort: by_weight
 蜻蜓	qing ting	315
 倾听	qing ting	815
 青铜	qing tong	401
-请你	qing ni	331161
+请你	qing ni	331162
 青年	qing nian	5276
 青鸟	qing niao	225
 请您	qing nin	4652
@@ -38608,7 +38609,7 @@ sort: by_weight
 陷入	xian ru	2883
 闲杂	xian za	246965
 先在	xian zai	442
-现在	xian zai	247015
+现在	xian zai	247017
 仙子	xian zi	712
 先走	xian zou	246608
 先祖	xian zu	136
@@ -41243,7 +41244,7 @@ sort: by_weight
 知性	zhi xing	228
 之星	zhi xing	636
 之行	zhi xing	818
-执行	zhi xing	975907
+执行	zhi xing	975913
 只许	zhi xu	123
 只须	zhi xu	163
 只需	zhi xu	2064
@@ -43064,7 +43065,7 @@ sort: by_weight
 崇敬	chong jing	530
 憧憬	chong jing	830
 充气	chong qi	305
-重启	chong qi	127109
+重启	chong qi	127111
 重庆	chong qing	8546
 冲去	chong qu	120
 充血	chong xue	304
@@ -44599,7 +44600,7 @@ sort: by_weight
 是很	shi hen	3122
 失衡	shi heng	623
 事后	shi hou	1474
-时候	shi hou	1182450
+时候	shi hou	1182454
 石斛	shi hu	135
 失火	shi huo	188
 石灰	shi hui	206
@@ -44684,7 +44685,7 @@ sort: by_weight
 时限	shi xian	470
 视线	shi xian	1181496
 事先	shi xian	2183
-实现	shi xian	1182691
+实现	shi xian	1182692
 时效	shi xiao	258
 实效	shi xiao	492
 失效	shi xiao	1182469
@@ -44900,7 +44901,7 @@ sort: by_weight
 试用	shi yong	1182053
 实用	shi yong	3532
 适用	shi yong	4459
-使用	shi yong	1182486
+使用	shi yong	1182645
 适于	shi yu	274
 始于	shi yu	448
 十余	shi yu	707
@@ -45815,7 +45816,7 @@ sort: by_weight
 人意	ren yi	200
 仁义	ren yi	206
 任一	ren yi	1500545
-任意	ren yi	1500802
+任意	ren yi	1500930
 人影	ren ying	455
 人有	ren you	330
 任由	ren you	425
@@ -50559,7 +50560,7 @@ sort: by_weight
 有家	you jia	302
 油价	you jia	1203
 又见	you jian	566
-右键	you jian	614282
+右键	you jian	614284
 邮件	you jian	614245
 幼教	you jiao	108
 又叫	you jiao	370
@@ -55589,7 +55590,7 @@ sort: by_weight
 快递费	kuai di fei	304723
 会计学	kuai ji xue	108
 会计师	kuai ji shi	418
-快捷键	kuai jie jian	806
+快捷键	kuai jie jian	807
 快节奏	kuai jie zou	160
 快车道	kuai che dao	130
 快餐店	kuai can dian	169
