@@ -18,8 +18,8 @@ sort: by_weight
 
 
 
-
-全局变量	quan ju bian liang	1
+成员变量	cheng yuan bian liang	1
+全局变量	quan ju bian liang	2
 局部变量	ju bu bian liang	2
 做的吗	zuo de ma	1
 历史栈	li shi zhan	1
@@ -826,7 +826,7 @@ sort: by_weight
 洪汗义	hong han yi	760
 情况下	qin kuang xia	331080
 这么一个	zhe mo yi ge	2
-里面的	li mian de	1128
+里面的	li mian de	1130
 删除这些文字	san chu ze xie wen zhi	2
 这些文字	zhe xie wen zhi	2
 这段文字	zhe duan wen zhi	975858
@@ -5622,7 +5622,7 @@ sort: by_weight
 纳	na	2103
 哪	na	1500809
 拿	na	1500511
-那	na	1500953
+那	na	1500955
 錼	nai	1
 耏	nai	1
 釢	nai	1
@@ -15131,7 +15131,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976333
 再	zai	976349
-在	zai	976521
+在	zai	976522
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -20614,9 +20614,9 @@ sort: by_weight
 不实	bu shi	318
 不失	bu shi	637
 不时	bu shi	1037
-不适	bu shi	591406
+不适	bu shi	591407
 布什	bu shi	1906
-不是	bu shi	591404
+不是	bu shi	591409
 不守	bu shou	116
 不收	bu shou	567
 不受	bu shou	590716
@@ -32942,7 +32942,7 @@ sort: by_weight
 喊声	han sheng	131
 韩式	han shi	153
 函授	han shou	172
-函数	han shu	665522
+函数	han shu	665529
 含税	han shui	232
 汗水	han shui	966
 汉人	han ren	470
@@ -49428,7 +49428,7 @@ sort: by_weight
 野生	ye sheng	62388
 夜市	ye shi	287
 也使	ye shi	511
-也是	ye shi	614923
+也是	ye shi	614929
 页首	ye shou	168
 野兽	ye shou	654
 页数	ye shu	178
