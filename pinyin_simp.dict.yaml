@@ -18,7 +18,8 @@ sort: by_weight
 
 
 
-成员变量	cheng yuan bian liang	1
+类里	nei li	1
+成员变量	cheng yuan bian liang	2
 全局变量	quan ju bian liang	2
 局部变量	ju bu bian liang	2
 做的吗	zuo de ma	1
@@ -2998,7 +2999,7 @@ sort: by_weight
 妈	ma	9875
 马	ma	325618
 嘛	ma	70738
-吗	ma	326280
+吗	ma	326281
 鷶	mai	0
 嘪	mai	1
 霢	mai	1
@@ -6372,7 +6373,7 @@ sort: by_weight
 泪	lei	2586
 雷	lei	4231
 累	lei	1500362
-类	lei	1500927
+类	lei	1500956
 蒚	li	0
 鯬	li	0
 鸝	li	0
@@ -15131,7 +15132,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976333
 再	zai	976349
-在	zai	976522
+在	zai	976523
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -44232,8 +44233,8 @@ sort: by_weight
 生猛	sheng meng	153
 声名	sheng ming	197
 盛名	sheng ming	198
-声明	sheng ming	3792
-生命	sheng ming	1182454
+声明	sheng ming	1182562
+生命	sheng ming	1182561
 生母	sheng mu	106
 圣母	sheng mu	1182165
 生发	sheng fa	119
@@ -48375,7 +48376,7 @@ sort: by_weight
 所言	suo yan	587
 索要	suo yao	1181234
 所要	suo yao	651
-所以	suo yi	1182649
+所以	suo yi	1182650
 索引	suo yin	1181247
 缩影	suo ying	294
 所有	suo you	1182642
