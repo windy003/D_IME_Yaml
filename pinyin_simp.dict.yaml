@@ -18,7 +18,9 @@ sort: by_weight
 
 
 
-类里	nei li	1
+
+安卓的	an zuo de	1
+类里	nei li	1500900
 成员变量	cheng yuan bian liang	2
 全局变量	quan ju bian liang	2
 局部变量	ju bu bian liang	2
@@ -1279,7 +1281,7 @@ sort: by_weight
 缓存命中率	huan chun ming zong lv	1
 在逃公主	zai tao gong zhu	975118
 文件路径	wen jian lu jin	1192949
-安卓开发	an zuo kai fa	83842
+安卓开发	an zuo kai fa	83843
 米家	mi jia	326128
 个人中心	ge ren zong xin	545
 家人们	jia ren men	1
@@ -1692,7 +1694,7 @@ sort: by_weight
 首拼	sou pin	1182171
 全拼	quan pin	330902
 怎么实现	zheng mo shi xian	974930
-九妹	jiu mei	558729
+九妹	jiu mei	558872
 同步面板	tong bu main ban	201
 剪切板	jian qie ban	201
 双向增量同步	suang xiang zheng liang tong bu	201
@@ -1731,7 +1733,7 @@ sort: by_weight
 常用语	chang yong yu	328
 一定	yi din	614784
 这样子	zhe yang zhi	976480
-是什么	shi sheng mo	1182747
+是什么	shi sheng mo	1182748
 简拼	jian pin	4643
 安卓	an zhuo	84148
 就这样子	jiu zhe yang zhi	100
@@ -1777,7 +1779,7 @@ sort: by_weight
 爸	ba	3625
 八	ba	6677
 把	ba	591424
-吧	ba	591414
+吧	ba	591425
 竡	bai	0
 拝	bai	2
 擘	bai	3
@@ -2999,7 +3001,7 @@ sort: by_weight
 妈	ma	9875
 马	ma	325618
 嘛	ma	70738
-吗	ma	326281
+吗	ma	326282
 鷶	mai	0
 嘪	mai	1
 霢	mai	1
@@ -4361,7 +4363,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4831130
+的	de	4831132
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -13259,7 +13261,7 @@ sort: by_weight
 钟	zhong	976029
 重	zhong	243218
 种	zhong	976128
-中	zhong	976518
+中	zhong	976525
 麆	zhu	0
 壴	zhu	0
 鮢	zhu	0
@@ -14670,7 +14672,7 @@ sort: by_weight
 使	shi	34422
 事	shi	1182739
 时	shi	1182755
-是	shi	1182752
+是	shi	1182756
 獣	shou	4
 綬	shou	5
 獸	shou	13
@@ -15132,7 +15134,7 @@ sort: by_weight
 仔	zai	1416
 载	zai	976333
 再	zai	976349
-在	zai	976523
+在	zai	976524
 酇	zan	0
 饡	zan	0
 禶	zan	1
@@ -17621,7 +17623,7 @@ sort: by_weight
 油	you	5961
 由	you	614958
 又	you	614915
-有	you	614962
+有	you	614963
 鯒	yong	0
 郺	yong	0
 鰫	yong	0
@@ -19847,7 +19849,7 @@ sort: by_weight
 遍历	bian li	298
 便利	bian li	1454
 变脸	bian lian	253
-变量	bian liang	591316
+变量	bian liang	591317
 边路	bian lu	236
 边个	bian ge	692
 变革	bian ge	1538
@@ -23574,8 +23576,8 @@ sort: by_weight
 副职	fu zhi	174
 肤质	fu zhi	203
 福祉	fu zhi	323
-赋值	fu zhi	69673
-复制	fu zhi	69800
+赋值	fu zhi	69826
+复制	fu zhi	69825
 抚州	fu zhou	114
 符咒	fu zhou	115
 福州	fu zhou	2708
@@ -24665,7 +24667,7 @@ sort: by_weight
 刀刃	dao ren	176
 道人	dao ren	203
 倒入	dao ru	574
-导入	dao ru	4831079
+导入	dao ru	4831081
 倒在	dao zai	882
 盗贼	dao zei	1795
 刀子	dao zi	451
@@ -28687,7 +28689,7 @@ sort: by_weight
 礼貌	li mao	1252
 厘米	li mi	1500235
 立面	li mian	204
-里面	li mian	1500895
+里面	li mian	1500896
 李敏	li min	120
 利民	li min	176
 李明	li ming	408
@@ -29723,7 +29725,7 @@ sort: by_weight
 芦荟	lu hui	339
 陆军	lu jun	762
 路基	lu ji	233
-路径	lu jing	1500946
+路径	lu jing	1500947
 路桥	lu qiao	315
 录取	lu qu	2255
 鲁迅	lu xun	1416
@@ -32943,7 +32945,7 @@ sort: by_weight
 喊声	han sheng	131
 韩式	han shi	153
 函授	han shou	172
-函数	han shu	665529
+函数	han shu	665530
 含税	han shui	232
 汗水	han shui	966
 汉人	han ren	470
@@ -36401,7 +36403,7 @@ sort: by_weight
 旧时	jiu shi	223
 九十	jiu shi	293
 救市	jiu shi	562
-就是	jiu shi	558940
+就是	jiu shi	558941
 就收	jiu shou	179
 旧书	jiu shu	191
 救赎	jiu shu	558706
@@ -36480,7 +36482,7 @@ sort: by_weight
 剧毒	ju du	172
 居多	ju duo	711
 剧团	ju tuan	275
-具体	ju ti	558935
+具体	ju ti	558936
 巨头	ju tou	1526
 剧痛	ju tong	163
 拘泥	ju ni	189
@@ -36636,7 +36638,7 @@ sort: by_weight
 拳脚	quan jiao	200
 全景	quan jing	401
 全剧	quan ju	127
-全局	quan ju	11040
+全局	quan ju	331154
 劝劝	quan quan	109
 全权	quan quan	248
 圈圈	quan quan	417
