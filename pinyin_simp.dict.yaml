@@ -18,7 +18,9 @@ sort: by_weight
 
 
 
-压注	ya zhu	1
+江峰时刻	jiang feng shi ke	1
+江峰	jiang feng	1
+压注	ya zhu	614996
 孙正义	sun zheng yi	1182803
 面包屑	mian bao xie	1
 重复了	cong fu le	242
@@ -1657,7 +1659,7 @@ sort: by_weight
 切分	qie fen	200
 我现在	wo xian zai	400
 段寄存器	duan ji cun qi	200
-大模型	da mo xin	4831151
+大模型	da mo xin	4831169
 藤咲舞	teng xiao wu	30
 陈立武	cheng li wu	30
 好了吗	hao le ma	200
@@ -1700,7 +1702,7 @@ sort: by_weight
 候选词	hou xuan ci	201
 第一个	di yi ge	441
 单个	dan ge	200
-是多少	shi duo sao	1182766
+是多少	shi duo sao	1182804
 截个图	jie ge tu	201
 虚拟环境	xu ni huan jin	200
 是一个	shi yi ge	1182019
@@ -1766,7 +1768,7 @@ sort: by_weight
 常用语	chang yong yu	328
 一定	yi din	614784
 这样子	zhe yang zhi	976481
-是什么	shi sheng mo	1182798
+是什么	shi sheng mo	1182805
 简拼	jian pin	4643
 安卓	an zhuo	84149
 就这样子	jiu zhe yang zhi	100
@@ -3864,7 +3866,7 @@ sort: by_weight
 凤	feng	2210
 冯	feng	2510
 疯	feng	3471
-峰	feng	3510
+峰	feng	69838
 封	feng	69786
 风	feng	69758
 鼣	fei	0
@@ -4396,7 +4398,7 @@ sort: by_weight
 德	de	7178
 地	de	4830875
 得	de	4829502
-的	de	4831162
+的	de	4831170
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -9943,7 +9945,7 @@ sort: by_weight
 姜	jiang	2467
 降	jiang	3488
 奖	jiang	4629
-江	jiang	5217
+江	jiang	558974
 讲	jiang	558731
 将	jiang	558929
 媎	jie	0
@@ -18068,7 +18070,7 @@ sort: by_weight
 碗	wan	1193071
 晚	wan	1192958
 完	wan	1193458
-万	wan	1193371
+万	wan	1193554
 玩	wan	1193122
 瀇	wang	0
 輞	wang	0
@@ -22021,7 +22023,7 @@ sort: by_weight
 霉素	mei su	149
 美院	mei yuan	191
 美圆	mei yuan	212
-美元	mei yuan	325690
+美元	mei yuan	326293
 每月	mei yue	4681
 美亚	mei ya	123
 眉眼	mei yan	115
@@ -24459,7 +24461,7 @@ sort: by_weight
 诞生	dan sheng	2355
 单是	dan shi	181
 胆识	dan shi	182
-但是	dan shi	4830948
+但是	dan shi	4831167
 单手	dan shou	395
 单数	dan shu	135
 淡水	dan shui	346
@@ -24731,7 +24733,7 @@ sort: by_weight
 的大	de da	1363
 得当	de dang	313
 得道	de dao	133
-得到	de dao	4829214
+得到	de dao	4831166
 得得	de de	122
 的第	de di	2238
 得多	de duo	3037
@@ -25765,7 +25767,7 @@ sort: by_weight
 多出	duo chu	13435
 多杀	duo sha	182
 躲闪	duo shan	219
-多少	duo shao	4830942
+多少	duo shao	4831168
 多食	duo shi	126
 多事	duo shi	213
 多时	duo shi	4828395
@@ -33910,7 +33912,7 @@ sort: by_weight
 会把	hui ba	1653
 灰白	hui bai	8231
 汇报	hui bao	3233
-回报	hui bao	3261
+回报	hui bao	665663
 会被	hui bei	665491
 会比	hui bi	665490
 回避	hui bi	1544
@@ -41221,7 +41223,7 @@ sort: by_weight
 纸盒	zhi he	191
 制衡	zhi heng	205
 滞后	zhi hou	899
-之后	zhi hou	976213
+之后	zhi hou	976556
 直呼	zhi hu	110
 支护	zhi hu	119
 之火	zhi huo	233
@@ -44654,7 +44656,7 @@ sort: by_weight
 石刻	shi ke	148
 食客	shi ke	249
 时可	shi ke	277
-时刻	shi ke	4371
+时刻	shi ke	1182806
 失控	shi kong	627
 时空	shi kong	1425
 石窟	shi ku	137
@@ -52415,7 +52417,7 @@ sort: by_weight
 阿伦	a lun	166
 阿拉	a la	730
 阿兰	a lan	173
-阿里	a li	84111
+阿里	a li	84190
 阿联	a lian	236
 阿龙	a long	106
 阿甘	a gan	237
