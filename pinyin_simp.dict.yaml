@@ -17,7 +17,10 @@ sort: by_weight
 
 
 
-存下	cun xia	1
+
+
+怎么表示	zheng mo biao shi	1
+存下	cun xia	127244
 心生畏惧	xin sheng wei ju	1
 望而却步	wang er que bu	1
 广播接收器	guang bo jie sou qi	2
@@ -1783,7 +1786,7 @@ sort: by_weight
 软删除	ruan san chu	136
 删了	san le	1371硬删除	yin san chua	100
 这里的	zhe li de	976288
-是什么意思	shi sheng mo yi si	1182790
+是什么意思	shi sheng mo yi si	1182791
 加了	jia le	558869
 树状结构	shu zhuang jie gou	100
 时间戳	shi jian cuo	798
@@ -3065,7 +3068,7 @@ sort: by_weight
 妈	ma	9875
 马	ma	326321
 嘛	ma	70738
-吗	ma	326327
+吗	ma	326328
 鷶	mai	0
 嘪	mai	1
 霢	mai	1
@@ -4427,7 +4430,7 @@ sort: by_weight
 德	de	7178
 地	de	4831220
 得	de	4829502
-的	de	4831229
+的	de	4831232
 扥	den	6
 扽	den	350
 璒	deng	0
@@ -14736,7 +14739,7 @@ sort: by_weight
 使	shi	34422
 事	shi	1182739
 时	shi	1182853
-是	shi	1182864
+是	shi	1182865
 獣	shou	4
 綬	shou	5
 獸	shou	13
@@ -17687,7 +17690,7 @@ sort: by_weight
 油	you	5961
 由	you	614976
 又	you	614915
-有	you	615020
+有	you	615028
 鯒	yong	0
 郺	yong	0
 鰫	yong	0
@@ -17745,7 +17748,7 @@ sort: by_weight
 拥	yong	801
 勇	yong	1939
 永	yong	2712
-用	yong	615026
+用	yong	615030
 稶	yu	0
 軉	yu	0
 礖	yu	0
@@ -18006,7 +18009,7 @@ sort: by_weight
 雨	yu	614697
 鱼	yu	614201
 于	yu	614929
-与	yu	614971
+与	yu	615029
 溛	wa	0
 膃	wa	1
 瓲	wa	1
@@ -25710,7 +25713,7 @@ sort: by_weight
 多分	duo fen	152
 多打	duo da	133
 多达	duo da	626
-多大	duo da	4828363
+多大	duo da	4831181
 多带	duo dai	115
 躲到	duo dao	216
 多得	duo de	287
@@ -27823,7 +27826,7 @@ sort: by_weight
 内在	nei zai	1450
 内脏	nei zang	409
 内资	nei zi	171
-内存	nei cun	1500881
+内存	nei cun	1500882
 内参	nei can	127
 内侧	nei ce	389
 内测	nei ce	655
@@ -28721,7 +28724,7 @@ sort: by_weight
 累积	lei ji	918
 累计	lei ji	2815
 累加	lei jia	158
-类型	lei xing	1500788
+类型	lei xing	1500791
 类中	lei zhong	105
 泪珠	lei zhu	151
 累赘	lei zhui	215
@@ -28753,7 +28756,7 @@ sort: by_weight
 礼貌	li mao	1252
 厘米	li mi	1500235
 立面	li mian	204
-里面	li mian	1500896
+里面	li mian	1500897
 李敏	li min	120
 利民	li min	176
 李明	li ming	408
@@ -40639,14 +40642,14 @@ sort: by_weight
 这轮	zhe lun	157
 这类	zhe lei	975694
 哲理	zhe li	478
-这里	zhe li	976565
+这里	zhe li	976566
 这俩	zhe lia	186
 着脸	zhe lian	375
 这辆	zhe liang	273
 这两	zhe liang	1408
 遮盖	zhe gai	975375
 这歌	zhe ge	288
-这个	zhe ge	976596
+这个	zhe ge	976597
 这跟	zhe gen	232
 这根	zhe gen	246
 这更	zhe geng	107
@@ -41649,7 +41652,7 @@ sort: by_weight
 重担	zhong dan	226
 中档	zhong dang	225
 中德	zhong de	154
-中的	zhong de	976430
+中的	zhong de	976433
 中等	zhong deng	976154
 中的	zhong di	976387
 种地	zhong di	287
@@ -41946,7 +41949,7 @@ sort: by_weight
 主将	zhu jiang	115
 主讲	zhu jiang	253
 珠江	zhu jiang	690
-注解	zhu jie	250
+注解	zhu jie	976564
 住进	zhu jin	975412
 铸就	zhu jiu	167
 主权	zhu quan	709
@@ -42262,7 +42265,7 @@ sort: by_weight
 纯净	chun jing	23258
 纯情	chun qing	457
 春秋	chun qiu	962
-春夏	chun xia	127241
+春夏	chun xia	127243
 春晓	chun xiao	161
 纯真	chun zhen	843
 纯正	chun zheng	493
@@ -45358,7 +45361,7 @@ sort: by_weight
 暑假	shu jia	3352
 树胶	shu jiao	105
 书局	shu ju	131
-数据	shu ju	1182811
+数据	shu ju	1182812
 竖起	shu qi	1181710
 舒淇	shu qi	367
 暑期	shu qi	784
@@ -46957,7 +46960,7 @@ sort: by_weight
 组件	zu jian	2224
 组建	zu jian	2385
 租界	zu jie	132
-租借	zu jie	975891
+租借	zu jie	976563
 租金	zu jin	1496
 族群	zu qun	285
 足球	zu qiu	4470
@@ -60267,7 +60270,7 @@ sort: by_weight
 二锅头	er guo tou	150
 二季度	er ji du	323
 二极管	er ji guan	257
-二进制	er jin zhi	162045
+二进制	er jin zhi	162046
 儿媳妇	er xi fu	178
 二十八	er shi ba	271
 二十多	er shi duo	566
